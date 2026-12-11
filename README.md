@@ -9,8 +9,8 @@ I build [Pareto Cybernetics](https://paretocybernetics.com): open-source tools f
 
 | Project | What it does |
 |---|---|
-| **[Gauss](https://github.com/michael-berardi/gauss)** | Minimal, provider-neutral coding-agent harness with model-managed context, parallel bash execution, and compatibility shims for Claude Code and Antigravity. |
-| **[Carl](https://github.com/michael-berardi/carl)** | Connects agents to chat, a web app and an API so you can supervise work, approve actions and schedule tasks. |
+| **[Gauss](https://github.com/michael-berardi/gauss)** | Minimal, zero-dependency, provider-neutral coding-agent harness and embeddable SDK (`gauss-harness`) with parallel tool execution, model-managed context, deterministic compaction, and compatibility shims for Claude Code and Antigravity. Powers Carl. |
+| **[Carl](https://github.com/michael-berardi/carl)** | Bot gateway powered by Gauss: connects your AI agents to Telegram, Slack, Discord, a web app, an OpenAI-compatible API and schedules so you can supervise work and approve risky commands with a tap. |
 | **[Steak Pi](https://github.com/michael-berardi/steak-pi)** | Adds subagents, local context compaction, edit verification and local models with their harness adapters to the Pi coding agent. |
 | **[Steak DSH](https://github.com/michael-berardi/steak-dsh)** | Adds model selection (local models and Gemini through Google's Antigravity CLI included), edit checks and file-edit boundaries to DeepSeek Harness through a plugin bundle and launcher. |
 | **[Steak Antigravity](https://github.com/michael-berardi/steak-antigravity)** | Connects Google's Antigravity CLI to UltraTerm and Steak Pi with USAP subagent delegation, UI Mode transcript publishing, edit verification, owned-paths guards and shared skills/rules. |
