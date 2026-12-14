@@ -1,71 +1,124 @@
 <picture>
   <source media="(max-width: 600px)" srcset="./assets/banner-mobile.svg">
-  <img src="./assets/banner.svg" alt="Pareto Cybernetics — tools for people and agents" width="100%">
+  <img src="./assets/banner.svg" alt="Michael Berardi — Building Motorcycles for the Mind" width="100%">
 </picture>
 
-I build [Pareto Cybernetics](https://paretocybernetics.com): open-source tools for working with AI agents, desktop apps and libraries that run locally.
+<p align="center">
+  <a href="https://paretocybernetics.com">Pareto Cybernetics</a> ·
+  <a href="https://paretocybernetics.com/benchmarks/">Benchmarks</a> ·
+  <a href="https://paretocybernetics.com/games/">Games</a> ·
+  <a href="https://libertydesign.studio">Liberty Design Studio</a> ·
+  <a href="https://mouseia.org">Mouseia</a> ·
+  <a href="https://x.com/ParetoCybernet">X</a>
+</p>
 
-## Agent infrastructure
+I'm Michael Berardi. I work between New York and Buenos Aires, run [Liberty Design Studio](https://libertydesign.studio), and publish the tools I build to run many AI coding agents on one machine under [Pareto Cybernetics](https://paretocybernetics.com).
 
-| Project | What it does |
-|---|---|
-| **[Gauss](https://github.com/michael-berardi/gauss)** | Minimal, zero-dependency, provider-neutral coding-agent harness and embeddable SDK (`gauss-harness`) with parallel tool execution, model-managed context, deterministic compaction, and compatibility shims for Claude Code and Antigravity. Powers Carl. |
-| **[Carl](https://github.com/michael-berardi/carl)** | Bot gateway powered by Gauss: connects your AI agents to Telegram, Slack, Discord, a web app, an OpenAI-compatible API and schedules so you can supervise work and approve risky commands with a tap. |
-| **[Steak Pi](https://github.com/michael-berardi/steak-pi)** | Adds subagents, local context compaction, edit verification and local models with their harness adapters to the Pi coding agent. |
-| **[Steak DSH](https://github.com/michael-berardi/steak-dsh)** | Adds model selection (local models and Gemini through Google's Antigravity CLI included), edit checks and file-edit boundaries to DeepSeek Harness through a plugin bundle and launcher. |
-| **[Steak Antigravity](https://github.com/michael-berardi/steak-antigravity)** | Connects Google's Antigravity CLI to UltraTerm and Steak Pi with USAP subagent delegation, UI Mode transcript publishing, edit verification, owned-paths guards and shared skills/rules. |
-| **[UltraCompress](https://github.com/michael-berardi/ultracompress)** | Compacts agent context locally without a model call while keeping the original session searchable. |
-| **[Retex](https://github.com/michael-berardi/retex)** | Searches and manages Markdown vaults through a machine-readable CLI and MCP server. |
-| **[ParetoBench](https://github.com/michael-berardi/paretobench)** | Compares coding-agent harnesses and models on the same tasks for correctness, cost and time. |
-| **[UltraPlan](https://github.com/michael-berardi/ultraplan)** | Tracks phased agent tasks and their progress in local JSON and Markdown files. |
-| **[UltraTerm Subagent Protocol (USAP)](https://github.com/michael-berardi/ultraterm-subagent-protocol)** | Guides adaptive delegation according to independent work and host capacity, with bounded assignments and review of every result. |
-| **[UltraTerm Terminal Protocol (UTP)](https://github.com/michael-berardi/ultraterm-protocol)** | Lets local agents inspect and control persistent UltraTerm terminal sessions through a private Unix socket. |
-| **[OverSeer Browser](https://github.com/michael-berardi/overseer-browser)** | Controls Chromium through a local CLI, browser extension and native host. |
-| **[UltraTerm Computer Use](https://github.com/michael-berardi/ultraterm-computer-use)** | Lets agents inspect and operate desktop apps through a local skill and CLI on macOS, Linux and Windows. |
-| **[Rusty Mirror](https://github.com/michael-berardi/rusty-mirror)** | Gives Tauri developers and testing agents a hidden second app window for inspecting and trying frontend changes. |
-| **[Smart Build](https://github.com/michael-berardi/smart-build)** | Queues heavy builds and tests per user, limits concurrency and serializes work in each Git worktree. |
-| **[TrimReaper](https://github.com/michael-berardi/TrimReaper)** | Reclaims disk space left by coding agents on macOS after checking job state, Git and retention rules. |
-| **[ultra-inference-optimization](https://github.com/michael-berardi/ultra-inference-optimization)** | Measures and tunes a local LLM server's speed one setting at a time, keeping only changes that beat repeated controls and pass quality checks. |
+Each project started as a fix for something that broke in daily work: slow session compaction, high harness token overhead, disks filling with agent leftovers, builds fighting over CPU, and agents stopping with work unfinished. Everything here runs locally, stays provider-neutral, sends no telemetry, and is benchmarked in the open.
+
+---
+
+## Start here
+
+- **[Gauss](https://github.com/michael-berardi/gauss)** `JavaScript · Node 22+ · 0 deps` — Minimal, provider-neutral coding-agent harness built around one shell tool, parallel execution, model-managed context, and compatibility shims for Claude Code and Antigravity. Also ships as the embeddable `gauss-harness` SDK powering Carl.
+- **[Carl](https://github.com/michael-berardi/carl)** `TypeScript` — Multi-channel bot gateway connecting your AI agents to Telegram, Slack, Discord, a web UI, an OpenAI-compatible API, and schedules, with tap-to-approve guards and a macOS kernel sandbox. Runs on Gauss as its sole production dependency.
+- **[UltraCompress](https://github.com/michael-berardi/ultracompress)** `Rust` — Deterministic local session compaction without a model call, lossless disk recall, and auto-compress on unrelated task shifts. Adapters for Pi, Claude Code, Carl, and Hermes Agent.
+- **[Steak Pi](https://github.com/michael-berardi/steak-pi)** `TypeScript` — Adaptive-width subagents, local compaction, verify-after-edit, and a session plan for the Pi coding agent. Bring your own models and routes.
+- **[Retex](https://github.com/michael-berardi/retex)** `Swift` — Local-first Markdown knowledge engine with a fast CLI, a read-only-by-default MCP server, Notion/Obsidian import, and encrypted exports. Your notes stay plain files.
+- **[ParetoBench](https://github.com/michael-berardi/paretobench)** `Python` — One open benchmark with two benches (Harness and Model): hidden deterministic checkers, fresh fixtures, paired bootstrap intervals, and cost/time Pareto frontiers.
+
+## Measured
+
+| Project | Result | Baseline & source |
+|---|---|---|
+| **[Gauss](https://github.com/michael-berardi/gauss)** `0.4.2` | **0.49×** cost (`$0.0094` vs `$0.0192`), **40/40** correct, cheaper in 40/40 pairs | Claude Code `2.1.345` on Claude Sonnet 5.5 ([ParetoBench, 2026-12-11](https://github.com/michael-berardi/paretobench/tree/main/benchmarks/2026-12-11-harness-sonnet-short)) |
+| **[Gauss](https://github.com/michael-berardi/gauss)** `0.4.2` | **0.46×** cost (`$0.0012` vs `$0.0025`), **40/40** correct, cheaper in 39/40 pairs | Claude Code `2.1.345` on Claude Haiku 5.5 ([ParetoBench, 2026-12-11](https://github.com/michael-berardi/paretobench/tree/main/benchmarks/2026-12-11-harness-haiku-short)) |
+| **[Steak Pi](https://github.com/michael-berardi/steak-pi)** `0.50.2` | **0.52×** cost (`$0.0099` vs `$0.0192`), **40/40** correct, cheaper in 39/40 pairs | Claude Code `2.1.345` on Claude Sonnet 5.5 ([ParetoBench, 2026-12-11](https://github.com/michael-berardi/paretobench/tree/main/benchmarks/2026-12-11-harness-sonnet-short)) |
+| **[Steak DSH](https://github.com/michael-berardi/steak-dsh)** `0.22.0` | **0.54×** cost (`$0.00056` vs `$0.00104`), **0.83×** time, **40/40** correct, cheaper in 32/40 pairs | Stock DeepSeek Harness `0.2.2-rc.1` on DeepSeek V4.1 Flash ([ParetoBench, 2026-12-11](https://github.com/michael-berardi/paretobench/tree/main/benchmarks/2026-12-11-harness-deepseek-short)) |
+| **[UltraCompress](https://github.com/michael-berardi/ultracompress)** `0.7.0` | **20 ms** (`37 MB` RSS) on a 58 MB session; **91.8%** mean context reduction; **90.3%** hit@1 / **97.9%** hit@5 recall; **$0** compaction API cost | 24 recorded sessions (288 samples) + 18 held-out sessions (`100.0%` hit@5) ([BENCHMARKS.md](https://github.com/michael-berardi/ultracompress/blob/main/docs/BENCHMARKS.md)) |
+| **[Carapace](https://github.com/michael-berardi/carapace)** `0.2.0` | **4.2–8.0 µs** core action cost (0–100 rows); **46.8 µs** at 1,000 rows over a 12-function C ABI | `cargo run --release -p carapace --example bench` ([architecture.md](https://github.com/michael-berardi/carapace/blob/main/docs/architecture.md)) |
+
+<sub>Short-set harness runs test overhead and reliability on 20 small Python tasks × 2 repeats, not large-project capability; cost is list price applied to token counts. Versions listed are the exact releases measured. Full methodology, raw runs, and limits live in <a href="https://github.com/michael-berardi/paretobench/blob/main/docs/RESULTS.md">ParetoBench</a>.</sub>
+
+## How the agent stack fits together
+
+<picture>
+  <source media="(prefers-color-scheme: light) and (max-width: 600px)" srcset="./assets/stack-light-mobile.svg">
+  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="./assets/stack-dark-mobile.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg">
+  <img src="./assets/stack-dark.svg" alt="Pareto Cybernetics five-layer agent infrastructure stack: 01 Reach (Carl powered by Gauss), 02 Run (Gauss, Steak Pi, Steak DSH, Steak Antigravity), 03 Remember and Plan (UltraCompress, Retex, USAP, UltraPlan), 04 Operate and Hygiene (OverSeer Browser, Computer Use, UTP, Rusty Mirror, Smart Build, TrimReaper, uio), and 05 Measure (ParetoBench benchmarking the harness and memory layers)." width="100%">
+</picture>
+
+Each tool works standalone. Together they cover reaching your agents, running them on any model, preserving context and notes across long sessions, operating real desktop apps and browsers, and keeping the host machine fast.
+
+---
+
+## More agent tools
+
+### Harness plugins
+
+| Project | Language | What it does |
+|---|---|---|
+| **[Steak DSH](https://github.com/michael-berardi/steak-dsh)** | JavaScript | Plugin bundle and launcher for DeepSeek Harness (`dsh`) adding verify-after-edit, owned-path boundaries, and model flags (including local models and Gemini via Antigravity CLI). |
+| **[Steak Antigravity](https://github.com/michael-berardi/steak-antigravity)** | Python | Native plugin for Google Antigravity CLI (`agy`) adding USAP subagent delegation, transcript sync, edit verification, owned-path guards, and shared skills. Zero npm dependencies. |
+
+### Coordination & planning
+
+| Project | Language | What it does |
+|---|---|---|
+| **[USAP](https://github.com/michael-berardi/ultraterm-subagent-protocol)** | Python / Skill | Vendor-neutral 5-step subagent delegation skill: route, parallelize within host capacity, pick model tiers, bound file ownership, and verify every result. |
+| **[UltraPlan](https://github.com/michael-berardi/ultraplan)** | TypeScript | Phased task tracker (`ut-todo`) stored in local JSON and Markdown outside the agent's context window: one active task, honest blocked states, zero runtime dependencies. |
+
+### Browser, desktop & terminal control
+
+| Project | Language | What it does |
+|---|---|---|
+| **[OverSeer Browser](https://github.com/michael-berardi/overseer-browser)** | Python | Local-first JSON CLI and Chromium extension driving isolated Chrome for Testing agent windows so your everyday tabs stay yours. |
+| **[UltraTerm Computer Use](https://github.com/michael-berardi/ultraterm-computer-use)** | Swift | Local desktop automation skill, CLI, and optional MCP server on macOS, Linux, and Windows with background operation and stale-screen protection. |
+| **[UTP](https://github.com/michael-berardi/ultraterm-protocol)** | Python | Pure-stdlib JSON Lines protocol over private same-user Unix sockets for inspecting and controlling persistent terminal sessions with identity-bound handoffs. |
+| **[Rusty Mirror](https://github.com/michael-berardi/rusty-mirror)** | Rust | Hidden, disposable, effect-denied twin of a live Tauri app window so agents can inspect the DOM, take native screenshots, and hot-swap rebuilt frontends without touching real state. |
+
+### Machine hygiene & local inference
+
+| Project | Language | What it does |
+|---|---|---|
+| **[Smart Build](https://github.com/michael-berardi/smart-build)** | Python | Fair, per-user queue for heavy builds and tests: caps machine concurrency, serializes each Git worktree, and deduplicates identical queued commands with `--coalesce`. No daemon, zero dependencies. |
+| **[TrimReaper](https://github.com/michael-berardi/TrimReaper)** | Python | Reclaims coding-agent disk leftovers on macOS through 15 ordered safety gates (job state, Git status, running processes, verified archives, and receipts). CLI and MCP server. |
+| **[Ultra Inference Optimization](https://github.com/michael-berardi/ultra-inference-optimization)** | Python | Pure-stdlib CLI (`uio`) that measures, bounds, and hill-climbs local LLM server throughput one change at a time with interleaved controls and quality gates. |
+
+---
 
 ## Apps
 
-| Project | What it does |
-|---|---|
-| **[Skribi](https://github.com/michael-berardi/skribi)** | Reads and edits long works, Markdown libraries and Retex vaults as ordinary files. |
-| **[Concept](https://github.com/michael-berardi/concept)** | Organizes team pages, databases and boards in Markdown through a Mac app or self-hosted web app. |
-| **[Good Night](https://github.com/michael-berardi/goodnight)** | Warms screens after sunset and dims supported displays on macOS and Windows. |
-| **[UltraLink](https://github.com/michael-berardi/ultralink)** | Shows Starlink traffic, outages and obstructions in the Mac menu bar without changing dish settings. |
-| **[OpenMail](https://github.com/michael-berardi/openmail)** | Stores and searches IMAP mail locally, with a web app, Mac app, command-line tools and scoped MCP access. |
-| **[OmniTrade](https://github.com/michael-berardi/omnitrade)** | Private, local quant research platform: bring your own encrypted signals, see today's trades with confidence and capacity, with a C++ engine, web UI and desktop app. |
+| App | Stack | Platform | What it does |
+|---|---|---|---|
+| **[Skribi](https://github.com/michael-berardi/skribi)** | Rust | macOS · Windows · Linux | Calm desktop reader and editor for long works, Markdown libraries, Retex vaults, Notion/Obsidian imports, and Mouseia editions. |
+| **[Concept](https://github.com/michael-berardi/concept)** | TypeScript | macOS · Self-hosted web | Team pages, databases, and boards stored as plain Markdown with Git sync and Retex compatibility. |
+| **[OpenMail](https://github.com/michael-berardi/openmail)** | Go · Swift | macOS · Linux · Windows | Single-binary local IMAP store in SQLite with a native Mac app, web UI, CLI, and scoped MCP server enforcing a send policy and human approval step. |
+| **[Good Night](https://github.com/michael-berardi/goodnight)** | Rust | macOS · Windows | Warms screens down to 1,200 K after sunset and dims supported displays all the way to black. Built on Carapace. |
+| **[UltraLink](https://github.com/michael-berardi/ultralink)** | Swift | macOS 13+ | Lightweight menu bar monitor reading Starlink traffic, outages, and obstructions directly from the local dish with 7-day history. |
+| **[OmniTrade](https://github.com/michael-berardi/omnitrade)** | C++ | macOS · Linux · Windows | Local, private quant research platform (Apache-2.0): bring your own signals, encrypted packs and profiles, trade book with confidence and capacity, web UI, and desktop app. |
 
-## Games
+## Libraries & methods
 
-Free to play in the browser at [paretocybernetics.com/games](https://paretocybernetics.com/games/).
+| Project | Language | What it does |
+|---|---|---|
+| **[Champollion](https://github.com/michael-berardi/champollion)** | Python | Source-first translation protocol, 21 offline verification checks, and PDF/EPUB typesetting for complete works — developed from [Mouseia](https://mouseia.org). |
+| **[Carapace](https://github.com/michael-berardi/carapace)** | Rust | Write an app's core once in Rust and drive generated SwiftUI, Tauri/TypeScript, and Node shells over a 12-function C ABI with schema-fingerprinted bindings. Powers Good Night. |
+| **[ultra-media-remote](https://github.com/michael-berardi/ultra-media-remote)** | Rust · Swift | Read macOS Now Playing metadata, artwork, transport, and volume from safe Rust without linking Apple's private MediaRemote framework. |
 
-| Game | What it is |
-|---|---|
-| **[Castles of Sand](https://paretocybernetics.com/games/castles-of-sand/)** | A first-person multiplayer demolition game: wreck a private island villa, block by block, with real structural collapse. |
-| **[Load Bearing](https://paretocybernetics.com/games/load-bearing/)** | A first-person voxel demolition game: find what holds a four-storey mill up, cut exactly that, and the floors crush down by themselves. |
-| **[Rust Belt](https://paretocybernetics.com/games/rust-belt/)** | A pixel-art wrecking game: take a working automated foundry apart, part by part, by cutting its power, belts and fuel. |
-| **[Amoeba](https://paretocybernetics.com/games/amoeba/)** | Life in a drop of pond water. |
+## Browser games
 
-## Libraries and methods
+Free WebGL 2 games playable directly in the browser at [paretocybernetics.com/games](https://paretocybernetics.com/games/):
 
-| Project | What it does |
-|---|---|
-| **[Champollion](https://github.com/michael-berardi/champollion)** | Keeps originals, translations and review evidence together and checks structure and provenance with offline tools. |
-| **[Carapace](https://github.com/michael-berardi/carapace)** | Shares a Rust application core across SwiftUI, Tauri and Node interfaces using generated bindings. |
-| **[ultra-media-remote](https://github.com/michael-berardi/ultra-media-remote)** | Reads macOS Now Playing metadata and controls playback from Rust. |
+- **[Castles of Sand](https://paretocybernetics.com/games/castles-of-sand/)** — First-person multiplayer demolition: wreck a private island villa block by block with real structural collapse.
+- **[Load Bearing](https://paretocybernetics.com/games/load-bearing/)** — First-person voxel demolition: find what holds a four-story mill up, cut only that, and let the floors crush down by themselves.
+- **[Rust Belt](https://paretocybernetics.com/games/rust-belt/)** — Pixel-art wrecking inside a working automated foundry: cut its power, starve its guns, spill fuel, and take the core apart.
+- **[Amoeba](https://paretocybernetics.com/games/amoeba/)** — Microscope evolution game: grow from a single green cell up a seven-step pond-water food chain.
 
-## Community
+---
 
-| Repository | What it contains |
-|---|---|
-| **[.github](https://github.com/michael-berardi/.github)** | Provides default community guidelines, support information and contribution templates. |
-| **[michael-berardi](https://github.com/michael-berardi/michael-berardi)** | Maintains this profile and its project directory. |
+**Licenses & contributing:** Repositories are MIT-licensed except OmniTrade (Apache-2.0). Issues and pull requests are welcome in each project; shared community guidelines live in [`.github`](https://github.com/michael-berardi/.github).
 
-## Privacy
-
-This page has no analytics, telemetry, tracking pixels or remote fonts: its banner and fonts are embedded in the SVGs in `assets/`, and beyond loading the page from GitHub it makes no network requests unless you open a link or use a listed project, each of which handles its own data.
-
-Issues and pull requests are welcome in each project repository.
+**Privacy:** This profile makes zero third-party network requests — no analytics, telemetry, tracking pixels, external badge hosts, or remote fonts. Every graphic and subset font is embedded in `assets/`.

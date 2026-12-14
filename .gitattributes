@@ -1,0 +1,2 @@
+assets/*.py linguist-detectable=false
+scripts/*.py linguist-detectable=false
