@@ -40,6 +40,8 @@ Each project started as a fix for something that broke in daily work: slow sessi
 
 <sub>Short-set harness runs test overhead and reliability on 20 small Python tasks × 2 repeats, not large-project capability; cost is list price applied to token counts. Versions listed are the exact releases measured. Full methodology, raw runs, and limits live in <a href="https://github.com/michael-berardi/paretobench/blob/main/docs/RESULTS.md">ParetoBench</a>.</sub>
 
+If one of these tools saved you time or tokens, starring its repository is the simplest way to help other developers find it.
+
 ## How the agent stack fits together
 
 <picture>
