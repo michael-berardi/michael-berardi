@@ -44,7 +44,7 @@ Each project started as a fix for something that broke in daily work: slow sessi
 
 <sub>Short-set harness runs test overhead and reliability on 20 small Python tasks × 2 repeats, not large-project capability; cost is list price applied to token counts. Versions listed are the exact releases measured, which can trail the current release. Full methodology, raw runs, and limits live in <a href="https://github.com/michael-berardi/paretobench/blob/main/docs/RESULTS.md">ParetoBench</a>.</sub>
 
-Current releases (20&nbsp;Dec&nbsp;2026): Clack `0.4.1` · Bezel `0.4.3` · Gauss `2.0.0` · Carl `0.31.2` · Retex `1.12.2` · UltraCompress `0.10.4` · Rusty Mirror `0.5.3` · Skribi `0.3.3` · Good Night `0.6.4` · ultra-media-remote `0.4.3` · UltraVox `0.13.9`.
+Current releases (20&nbsp;Dec&nbsp;2026): Clack `0.4.1` · Bezel `0.4.4` · Gauss `2.0.0` · Carl `0.31.2` · Retex `1.12.2` · UltraCompress `0.10.4` · Rusty Mirror `0.5.3` · Skribi `0.3.3` · Good Night `0.6.4` · ultra-media-remote `0.4.3` · UltraVox `0.13.9`.
 
 If one of these tools saved you time or tokens, starring its repository is the simplest way to help other developers find it.
 
