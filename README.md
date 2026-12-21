@@ -34,7 +34,7 @@ Each project started as a fix for something that broke in daily work: slow sessi
 | Project | Result | Baseline & source |
 |---|---|---|
 | **[Clack](https://paretocybernetics.com/projects/clack/)**&nbsp;`0.3.0` | **14.82 ms** (50k JSON+SHA-256, **1.91 MiB** RSS), **21.24 ms** (50M loop), **60.5 ms** edit rebuild (**17.3 ms** no-op), **51.3 KiB** binary (**33.6 KiB** hello) | Rust 1.97 LTO `35.14 ms` / `343.9 KiB` / `36.8–81.3 MiB target/`, Go 1.27 `115.05 ms` ([Clack benchmarks](https://github.com/michael-berardi/clack/blob/main/bench/results/apple-silicon-arm64.json), Dec&nbsp;2026) |
-| **[Bezel](https://paretocybernetics.com/projects/bezel/)**&nbsp;`0.3.0` | **1.00–1.41 s** release build, **258.4 KiB** standalone binary, **0 B** app `target/`, **230.0 ms** headless WKWebView+IPC | Tauri 2 `30.02 s` build / `6.39 MiB` stripped / `866.8 MiB target/` ([Bezel benchmarks](https://github.com/michael-berardi/bezel/blob/main/bench/results/apple-silicon-arm64.json), Dec&nbsp;2026) |
+| **[Bezel](https://paretocybernetics.com/projects/bezel/)**&nbsp;`0.4.3` | **1.96 s** first release build, **1.57 s** rebuild, **300.5 KiB** standalone app, **0 B** app `target/` | Tauri 2.13.1 stock starter `71.6 s` / `53.3 s` / `3.8 MiB` / `944.4 MiB target/` ([Bezel benchmarks](https://github.com/michael-berardi/bezel/blob/main/bench/results/apple-silicon-arm64.json), Dec&nbsp;2026) |
 | **[Gauss](https://github.com/michael-berardi/gauss)**&nbsp;`0.4.2` | **0.49×** cost (`$0.0094` vs `$0.0192`), **40/40** correct, cheaper in 40/40 pairs | Claude Code `2.1.345`, Sonnet 5.5 ([ParetoBench](https://github.com/michael-berardi/paretobench/tree/main/benchmarks/2026-12-11-harness-sonnet-short), Dec&nbsp;2026) |
 | **[Steak&nbsp;Pi](https://github.com/michael-berardi/steak-pi)**&nbsp;`0.50.2` | **0.52×** cost (`$0.0099` vs `$0.0192`), **40/40** correct, cheaper in 39/40 pairs | Claude Code `2.1.345`, Sonnet 5.5 ([ParetoBench](https://github.com/michael-berardi/paretobench/tree/main/benchmarks/2026-12-11-harness-sonnet-short), Dec&nbsp;2026) |
 | **[Steak&nbsp;DSH](https://github.com/michael-berardi/steak-dsh)**&nbsp;`0.22.0` | **0.54×** cost (`$0.00056` vs `$0.00104`), **0.83×** time, **40/40** correct, cheaper in 32/40 pairs | Stock DSH `0.2.2-rc.1`, DeepSeek V4.1 Flash ([ParetoBench](https://github.com/michael-berardi/paretobench/tree/main/benchmarks/2026-12-11-harness-deepseek-short), Dec&nbsp;2026) |
@@ -44,7 +44,7 @@ Each project started as a fix for something that broke in daily work: slow sessi
 
 <sub>Short-set harness runs test overhead and reliability on 20 small Python tasks × 2 repeats, not large-project capability; cost is list price applied to token counts. Versions listed are the exact releases measured, which can trail the current release. Full methodology, raw runs, and limits live in <a href="https://github.com/michael-berardi/paretobench/blob/main/docs/RESULTS.md">ParetoBench</a>.</sub>
 
-Current releases (20&nbsp;Dec&nbsp;2026): Clack `0.4.1` · Bezel `0.4.1` · Gauss `2.0.0` · Carl `0.31.2` · Retex `1.12.2` · UltraCompress `0.10.4` · Rusty Mirror `0.5.3` · Skribi `0.3.3` · Good Night `0.6.4` · ultra-media-remote `0.4.3` · UltraVox `0.13.9`.
+Current releases (20&nbsp;Dec&nbsp;2026): Clack `0.4.1` · Bezel `0.4.3` · Gauss `2.0.0` · Carl `0.31.2` · Retex `1.12.2` · UltraCompress `0.10.4` · Rusty Mirror `0.5.3` · Skribi `0.3.3` · Good Night `0.6.4` · ultra-media-remote `0.4.3` · UltraVox `0.13.9`.
 
 If one of these tools saved you time or tokens, starring its repository is the simplest way to help other developers find it.
 
