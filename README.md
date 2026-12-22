@@ -122,8 +122,6 @@ Each tool works standalone. Together they cover reaching your agents, running th
 Free WebGL 2 games playable directly in the browser at [paretocybernetics.com/games](https://paretocybernetics.com/games/):
 
 - **[Castles of Sand](https://paretocybernetics.com/games/castles-of-sand/)** — First-person multiplayer demolition: wreck a private island villa block by block with real structural collapse.
-- **[Load Bearing](https://paretocybernetics.com/games/load-bearing/)** — First-person voxel demolition: find what holds a four-story mill up, cut only that, and let the floors crush down by themselves.
-- **[Rust Belt](https://paretocybernetics.com/games/rust-belt/)** — Pixel-art wrecking inside a working automated foundry: cut its power, starve its guns, spill fuel, and take the core apart.
 - **[Amoeba](https://paretocybernetics.com/games/amoeba/)** — Microscope evolution game: grow from a single green cell up a seven-step pond-water food chain.
 
 ---
