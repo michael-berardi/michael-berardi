@@ -43,90 +43,100 @@ If you can build a web page, you can build a small Mac app with a little Clack c
 
 ## Get more from your coding agent
 
-- **[Steak Pi](https://github.com/michael-berardi/steak-pi)**  
-  **Big jobs, finished.** It splits a large job in the Pi coding agent between helpers, keeps the plan on your screen, and can run your tests after each change so mistakes show up at once. On the 20 tasks from the Gauss test, it cost over 30% less than Claude Code and solved every one, though it took longer.
+**[Steak Pi](https://github.com/michael-berardi/steak-pi) · Big coding jobs, split up, tested and finished**\
+It splits a large job in the Pi coding agent between helpers, keeps the plan on your screen, and can run your tests after each change so mistakes show up at once. On the 20 tasks from the Gauss test, it cost over 30% less than Claude Code and solved every one, though it took longer.
 
-- **[Steak DSH](https://github.com/michael-berardi/steak-dsh)**  
-  **DeepSeek's coding agent, for less.** On 20 small tasks it cost about a quarter less than the original, and it solved every one. It can also run your tests after each edit and keep the agent's edits inside the folders you choose.
+**[Steak DSH](https://github.com/michael-berardi/steak-dsh) · DeepSeek's coding agent, for less**\
+On 20 small tasks it cost about a quarter less than the original, and it solved every one. It can also run your tests after each edit and keep the agent's edits inside the folders you choose.
 
-- **[Steak Antigravity](https://github.com/michael-berardi/steak-antigravity)**  
-  **Better habits for Google's Antigravity.** Its editing tools cannot overwrite a file it has not opened, it can run your tests after each change, and it is reminded to finish when it stops halfway.
+**[Steak Antigravity](https://github.com/michael-berardi/steak-antigravity) · Fewer mistakes with Google's Antigravity**\
+Its editing tools cannot overwrite a file it has not opened, it can run your tests after each change, and it is reminded to finish when it stops halfway.
 
-- **[UltraPlan](https://github.com/michael-berardi/ultraplan)**  
-  **Know when "all done" is true.** Your agent's to-do list lives in a file you can open, so you always see what is finished, what is next, and what is stuck and why.
+**[UltraPlan](https://github.com/michael-berardi/ultraplan) · See what your agent has really finished**\
+Your agent's to-do list lives in a file you can open, so you always see what is finished, what is next, and what is stuck and why.
 
-- **[Subagent Protocol](https://github.com/michael-berardi/ultraterm-subagent-protocol)**  
-  **Agents that work as a team.** Short written rules stop agents from overwriting each other's files or reporting work they did not do. Each part goes to the cheapest model that can do it well, and the main agent checks the result itself.
+**[Subagent Protocol](https://github.com/michael-berardi/ultraterm-subagent-protocol) · Agents that work as a team**\
+Short written rules stop agents from overwriting each other's files or reporting work they did not do. Each part goes to the cheapest model that can do it well, and the main agent checks the result itself.
 
-- **[ParetoBench](https://github.com/michael-berardi/paretobench)**  
-  **Find out which agent is worth your money.** Each agent or model gets the same tasks, hidden tests decide if the work is correct, and you see what it cost. The raw data is public, so you can check my numbers too.
+**[ParetoBench](https://github.com/michael-berardi/paretobench) · Find out which agent is worth your money**\
+Each agent or model gets the same tasks, hidden tests decide if the work is correct, and you see what it cost. The raw data is public, so you can check my numbers too.
 
 ## Keep your computer fast
 
-- **[Smart Build](https://github.com/michael-berardi/smart-build)**  
-  **No more freezing when agents build.** When several agents build at once, everything slows down. Smart Build makes the builds take turns, in a fair order, so you can keep working. Just put it in front of the command you already use.
+**[Smart Build](https://github.com/michael-berardi/smart-build) · No more freezing when agents build**\
+When several agents build at once, everything slows down. Smart Build makes the builds take turns, in a fair order, so you can keep working. Just put it in front of the command you already use.
 
-- **[TrimReaper](https://github.com/michael-berardi/TrimReaper)**  
-  **Get your disk space back.** It finds the copies and build files that agents leave behind on a Mac. Before it deletes a folder, it checks that the job is finished, that no work is unsaved and that no program is using it.
+**[TrimReaper](https://github.com/michael-berardi/TrimReaper) · Get your disk space back**\
+It finds the copies and build files that agents leave behind on a Mac. Before it deletes a folder, it checks that the job is finished, that no work is unsaved and that no program is using it.
 
-- **[ultra-inference-optimization](https://github.com/michael-berardi/ultra-inference-optimization)**  
-  **Faster AI models on your own computer.** It tries one setting at a time in llama.cpp or splash, and keeps it only when the gain is clearly real and the answers do not get worse.
+**[ultra-inference-optimization](https://github.com/michael-berardi/ultra-inference-optimization) · Faster AI models on your own computer**\
+It tries one setting at a time in llama.cpp or splash, and keeps it only when the gain is clearly real and the answers do not get worse.
 
 ## Let agents use your computer, without giving it up
 
-- **[OverSeer Browser](https://github.com/michael-berardi/overseer-browser)**  
-  **A browser window for each agent.** Nothing jumps in front of you, and your tabs stay yours. When an agent needs a page you are signed in to, you can lend it that one tab.
+**[OverSeer Browser](https://github.com/michael-berardi/overseer-browser) · A browser window for each agent**\
+Nothing jumps in front of you, and your tabs stay yours. When an agent needs a page you are signed in to, you can lend it that one tab.
 
-- **[Computer Use](https://github.com/michael-berardi/ultraterm-computer-use)**  
-  **Let an agent work in your desktop apps.** It can see a window, click, type and scroll. On a Mac, it does this in the background while you keep using your mouse and keyboard.
+**[Computer Use](https://github.com/michael-berardi/ultraterm-computer-use) · Let an agent work in your desktop apps**\
+It can see a window, click, type and scroll. On a Mac, it does this in the background while you keep using your mouse and keyboard.
 
-- **[Rusty Mirror](https://github.com/michael-berardi/rusty-mirror)**  
-  **Test your Tauri app without touching it.** The agent gets a hidden copy of your app's window, where it can look, take screenshots and try changes. The window you are using stays as it is.
+**[Rusty Mirror](https://github.com/michael-berardi/rusty-mirror) · Test your Tauri app without touching it**\
+The agent gets a hidden copy of your app's window, where it can look, take screenshots and try changes. The window you are using stays as it is.
 
-- **[UltraTerm Protocol](https://github.com/michael-berardi/ultraterm-protocol)**  
-  **Stop carrying messages between terminals.** One agent in the UltraTerm app can see what another is doing, write to it or hand work over, and it all stays on your computer.
+**[UltraTerm Protocol](https://github.com/michael-berardi/ultraterm-protocol) · Stop carrying messages between terminals**\
+One agent in the UltraTerm app can see what another is doing, write to it or hand work over, and it all stays on your computer.
 
 ## Apps for every day
 
-- **[UltraVox](https://github.com/michael-berardi/ultravox)**  
-  **Talk instead of typing.** Dictate into other apps or turn a recording into text. Your voice never leaves your computer, and it works without internet once you have downloaded a speech model.
+**[UltraVox](https://github.com/michael-berardi/ultravox) · Talk instead of typing**\
+Dictate into other apps or turn a recording into text. Your voice never leaves your computer, and it works without internet once you have downloaded a speech model.
 
-- **[Skribi](https://github.com/michael-berardi/skribi)**  
-  **Read and write in peace.** A quiet Mac app for Markdown. A whole book is one continuous page, on warm paper or true black. There is no account, it never goes online, and the download is under 1 MB.
+**[Skribi](https://github.com/michael-berardi/skribi) · A quiet place to read and write on your Mac**\
+Skribi opens Markdown files. A whole book is one continuous page, on warm paper or true black. There is no account, it never goes online, and the download is under 1 MB.
 
-- **[Good Night](https://github.com/michael-berardi/goodnight)**  
-  **A softer screen in the evening.** Your Mac's screen warms slowly around sunset, as far as a deep amber, and returns to normal around sunrise. You can also dim it down to 20%. It never asks where you are and never goes online.
+**[Good Night](https://github.com/michael-berardi/goodnight) · A softer screen in the evening**\
+Your Mac's screen warms slowly around sunset, as far as a deep amber, and returns to normal around sunrise. You can also dim it down to 20%. It never asks where you are and never goes online.
 
-- **[UltraLink](https://github.com/michael-berardi/ultralink)**  
-  **Is it the dish, or is it you?** If you have Starlink, your Mac's menu bar shows your speed and outages, and a map shows which part of the sky is blocked.
+**[UltraLink](https://github.com/michael-berardi/ultralink) · Your Starlink speed and outages at a glance**\
+Is it the dish, or is it you? Your Mac's menu bar shows your speed and outages, and a map shows which part of the sky is blocked.
 
-- **[OpenMail](https://github.com/michael-berardi/openmail)**  
-  **Your email, on your own computer.** Read and search it offline. An AI agent can help, but only as far as you allow: you decide if it may read, organize or send, and it can never approve its own messages.
+**[OpenMail](https://github.com/michael-berardi/openmail) · Your email, on your own computer**\
+Read and search it offline. An AI agent can help, but only as far as you allow: you decide if it may read, organize or send, and it can never approve its own messages.
 
-- **[Concept](https://github.com/michael-berardi/concept)**  
-  **A team workspace you can take with you.** Pages, tables and boards, where every page and table row is an ordinary Markdown file that you own and can open in any text editor. Use it on a Mac or on your own server.
+**[Concept](https://github.com/michael-berardi/concept) · A team workspace you can take with you**\
+Pages, tables and boards, where every page and table row is an ordinary Markdown file that you own and can open in any text editor. Use it on a Mac or on your own server.
 
-- **[OmniTrade](https://github.com/michael-berardi/omnitrade)**  
-  **Test a trading idea before you risk money.** See how it would have done, how sure that result is, and how much you could put in before costs eat the gain. Your ideas stay on your computer.
+**[OmniTrade](https://github.com/michael-berardi/omnitrade) · Test a trading idea before you risk money**\
+See how it would have done, how sure that result is, and how much you could put in before costs eat the gain. Your ideas stay on your computer.
 
 ## For developers, writers and translators
 
-- **[Retex](https://github.com/michael-berardi/retex)**  
-  **Ask your own notes.** Search a folder of Markdown files by type, date, tag or plain words, and see which file each answer came from. A search through 500 notes takes about a hundredth of a second. Connect it to your AI agent, and it can look things up instead of asking you again.
+**[Retex](https://github.com/michael-berardi/retex) · Ask your own notes**\
+Search a folder of Markdown files by type, date, tag or plain words, and see which file each answer came from. A search through 500 notes takes about a hundredth of a second. Connect it to your AI agent, and it can look things up instead of asking you again.
 
-- **[Carapace](https://github.com/michael-berardi/carapace)**  
-  **Write your app's rules once.** Keep the data and rules in Rust, and use them from a Mac app, an iPhone app, a Tauri app or Node.js. Carapace writes the code that connects them. If the parts stop matching, the app refuses to connect instead of misbehaving.
+**[Carapace](https://github.com/michael-berardi/carapace) · One Rust core for your Mac, iPhone and Node.js apps**\
+Keep the data and rules in Rust, and use them from a Mac app, an iPhone app, a Tauri app or Node.js. Carapace writes the code that connects them. If the parts stop matching, the app refuses to connect instead of misbehaving.
 
-- **[ultra-media-remote](https://github.com/michael-berardi/ultra-media-remote)**  
-  **Know what is playing on your Mac.** Your script or widget gets the title, artist and artwork from any app that shares them with macOS, and can play, pause or skip.
+**[ultra-media-remote](https://github.com/michael-berardi/ultra-media-remote) · Know what is playing on your Mac**\
+Your script or widget gets the title, artist and artwork from any app that shares them with macOS, and can play, pause or skip.
 
-- **[Champollion](https://github.com/michael-berardi/champollion)**  
-  **Translate a whole book without losing any of it.** It points out missing sections, changed numbers and passages that are suspiciously short. I made it for [Mouseia](https://mouseia.org), an open library of original texts beside new translations.
+**[Champollion](https://github.com/michael-berardi/champollion) · Translate a whole book without losing any of it**\
+It points out missing sections, changed numbers and passages that are suspiciously short. I made it for [Mouseia](https://mouseia.org), an open library of original texts beside new translations.
 
 ## Games
 
-[Castles of Sand](https://paretocybernetics.com/games/castles-of-sand/) lets you knock down a villa block by block with friends. In [Amoeba](https://paretocybernetics.com/games/amoeba/) you begin as a single cell and eat your way up the food chain. Both are free and run in your browser.
+Both are free and run in your browser.
+
+**[Castles of Sand](https://paretocybernetics.com/games/castles-of-sand/) · Knock down a villa with friends**\
+Break it apart block by block.
+
+**[Amoeba](https://paretocybernetics.com/games/amoeba/) · Eat your way up the food chain**\
+You begin as a single cell.
 
 ---
 
-The code is free to use and change under the MIT or Apache 2.0 license. UltraVox also has an optional paid version, and its official app sends a random ID to check for a license. The tests above come from December 2026. They use short tasks or a single example, so try the tools on your own work. Found a problem or have an idea? Open an issue in that project.
+The tests above come from December 2026. They use short tasks or a single example, so try the tools on your own work.
+
+The code is free to use and change under the MIT or Apache 2.0 license. UltraVox also has an optional paid version, and its official app sends a random ID to check for a license.
+
+Found a problem or have an idea? Open an issue in that project.
