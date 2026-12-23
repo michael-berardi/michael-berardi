@@ -13,9 +13,9 @@ I run many AI agents on one Mac. They got expensive. They lost track of long job
 
 ### [Gauss](https://github.com/michael-berardi/gauss)
 
-**A coding agent that did the same work for 59% less.**
+**The same work for less than half the cost.**
 
-Most coding agents send long instructions with every request, and you pay for them each time. Gauss gives the model a short prompt and one main tool. On 20 small coding tasks with the same model, both agents solved every task, at $0.0088 per task for Gauss and $0.0213 for Claude Code. Use your Claude Code, ChatGPT or Google Antigravity login, an API key, or a model on your own computer. [See the test](https://github.com/michael-berardi/paretobench/blob/main/docs/RESULTS.md)
+Most coding agents send long instructions with every request, and you pay for them each time. Gauss is a coding agent that gives the model a short prompt and one main tool. On 20 small coding tasks with the same model, it cost about 60% less than Claude Code, and both solved every task. Use your Claude Code, ChatGPT or Google Antigravity login, an API key, or a model on your own computer. [See the test](https://github.com/michael-berardi/paretobench/blob/main/docs/RESULTS.md)
 
 ### [UltraCompress](https://github.com/michael-berardi/ultracompress)
 
@@ -44,10 +44,10 @@ If you can build a web page, you can build a small Mac app with a little Clack c
 ## Get more from your coding agent
 
 - **[Steak Pi](https://github.com/michael-berardi/steak-pi)**  
-  **Big jobs, finished.** It splits a large job in the Pi coding agent between helpers, keeps the plan on your screen, and can run your tests after each change so mistakes show up at once. On the 20 tasks from the Gauss test, it cost 32% less than Claude Code and solved every one, though it took longer.
+  **Big jobs, finished.** It splits a large job in the Pi coding agent between helpers, keeps the plan on your screen, and can run your tests after each change so mistakes show up at once. On the 20 tasks from the Gauss test, it cost over 30% less than Claude Code and solved every one, though it took longer.
 
 - **[Steak DSH](https://github.com/michael-berardi/steak-dsh)**  
-  **DeepSeek's coding agent, 24% cheaper.** That is what it saved on 20 small tasks, and it solved every one. It can also run your tests after each edit and keep the agent's edits inside the folders you choose.
+  **DeepSeek's coding agent, for less.** On 20 small tasks it cost about a quarter less than the original, and it solved every one. It can also run your tests after each edit and keep the agent's edits inside the folders you choose.
 
 - **[Steak Antigravity](https://github.com/michael-berardi/steak-antigravity)**  
   **Better habits for Google's Antigravity.** Its editing tools cannot overwrite a file it has not opened, it can run your tests after each change, and it is reminded to finish when it stops halfway.
