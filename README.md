@@ -80,9 +80,6 @@ Nothing jumps in front of you, and your tabs stay yours. When an agent needs a p
 **[Computer Use](https://github.com/michael-berardi/ultraterm-computer-use) · Let an agent work in your desktop apps**\
 It can see a window, click, type and scroll. On a Mac, it does this in the background while you keep using your mouse and keyboard.
 
-**[Rusty Mirror](https://github.com/michael-berardi/rusty-mirror) · Test your Tauri app without touching it**\
-The agent gets a hidden copy of your app's window, where it can look, take screenshots and try changes. The window you are using stays as it is.
-
 **[UltraTerm Protocol](https://github.com/michael-berardi/ultraterm-protocol) · Stop carrying messages between terminals**\
 One agent in the UltraTerm app can see what another is doing, write to it or hand work over, and it all stays on your computer.
 
@@ -113,9 +110,6 @@ See how it would have done, how sure that result is, and how much you could put 
 
 **[Retex](https://github.com/michael-berardi/retex) · Ask your own notes**\
 Search a folder of Markdown files by type, date, tag or plain words, and see which file each answer came from. A search through 500 notes takes about a hundredth of a second. Connect it to your AI agent, and it can look things up instead of asking you again.
-
-**[Carapace](https://github.com/michael-berardi/carapace) · One Rust core for your Mac, iPhone and Node.js apps**\
-Keep the data and rules in Rust, and use them from a Mac app, an iPhone app, a Tauri app or Node.js. Carapace writes the code that connects them. If the parts stop matching, the app refuses to connect instead of misbehaving.
 
 **[ultra-media-remote](https://github.com/michael-berardi/ultra-media-remote) · Know what is playing on your Mac**\
 Your script or widget gets the title, artist and artwork from any app that shares them with macOS, and can play, pause or skip.
