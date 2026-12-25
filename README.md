@@ -33,13 +33,13 @@ A coding agent usually sits in a terminal, so when you walk away, you lose touch
 
 **A programming language that tries to prove your code is right.**
 
-Tests only cover the cases you thought of. In Clack, you write what a function needs and what it promises, and the compiler tries to prove it for every case. It is quick, too. One small test that uses its built-in data tools took 15 ms, against 33 ms in Rust, and the program was 53 KB instead of 352 KB. The Mac versions of Gauss, Carl, UltraCompress and Retex are written in it. [See the test](https://github.com/michael-berardi/clack/blob/main/docs/guide.md#measured)
+Tests only cover the cases you thought of. In Clack, you write what a function needs and what it promises, and the compiler tries to prove it for every case. It is quick, too. One small test that uses its built-in data tools took 13 ms, against 27 ms in Rust, and the program was 103 KB instead of 352 KB. The Mac versions of Gauss, Carl, UltraCompress and Retex are written in it. [See the test](https://github.com/michael-berardi/clack/blob/main/docs/guide.md#measured)
 
 ### [Bezel](https://github.com/michael-berardi/bezel)
 
 **Turn a web page into a desktop app in seconds.**
 
-If you can build a web page, you can build a small Mac app with a little Clack code, and you do not ship a whole browser inside it. On the same Mac, the first build of the starter app took 3.4 seconds, against 109 seconds for Tauri 2, and its window opened in about half the time. The app is about 330 KB instead of 4 MB, and it leaves no build files behind, where Tauri left almost 1 GB. Good Night and Skribi, below, are made with it. [See the test](https://github.com/michael-berardi/bezel/blob/main/docs/guide.md#measured-benchmarks-bezel-vs-tauri-2-apple-silicon-arm64)
+If you can build a web page, you can build a small app for Mac, Windows or Linux with a little Clack code, and you do not ship a whole browser inside it. On the same Mac, the first build of the starter app took 1.5 seconds, against 65 seconds for Tauri 2, and its window opened in a little more than half the time. The app is about 370 KB instead of 4 MB, and it leaves no build files behind, where Tauri left almost 1 GB. UltraVox, Good Night and Skribi, below, are made with it. [See the test](https://github.com/michael-berardi/bezel/blob/main/docs/guide.md#measured-benchmarks-bezel-vs-tauri-2-apple-silicon-arm64)
 
 ## Get more from your coding agent
 
@@ -86,7 +86,7 @@ One agent in the UltraTerm app can see what another is doing, write to it or han
 ## Apps for every day
 
 **[UltraVox](https://github.com/michael-berardi/ultravox) · Talk instead of typing**\
-Dictate into other apps or turn a recording into text. Your voice never leaves your computer, and it works without internet once you have downloaded a speech model.
+Dictate into other apps or turn a recording into text. Your voice never leaves your computer, and it works without internet once you have downloaded a speech model. For Mac, Windows and Linux.
 
 **[Skribi](https://github.com/michael-berardi/skribi) · A quiet place to read and write on your Mac**\
 Skribi opens Markdown files. A whole book is one continuous page, on warm paper or true black. There is no account, it never goes online, and the download is under 1 MB.
