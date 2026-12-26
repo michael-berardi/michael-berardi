@@ -16,6 +16,7 @@ I build free, local-first tools at [Pareto Cybernetics](https://paretocybernetic
 | **[Clackium](https://github.com/michael-berardi/clackium)** | Chrome, Headless Chromium | **2.4 MB** total vs. 1.5 GB Chrome (**625× smaller**), **2.3× faster** cold screenshots (**53% less RAM**), standalone Web Apps |
 | **[ClackTerm](https://paretocybernetics.com/projects/clackterm/)** | iTerm2, xterm.js | **1.0 MB** Liquid Glass app vs. 277 MB iTerm2, **10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor |
 | **[Gauss](https://github.com/michael-berardi/gauss)** | Claude Code, heavy CLI agents | **53–58% lower cost** across short benchmarks (100% solved), **9.6× fewer** first-request tokens, **1.2 MB** binary |
+| **[Jet](https://paretocybernetics.com/projects/jet/)** | llama.cpp, Splash on M5 Macs | **186 tok/s** on a 35B model vs. 69 in stock llama.cpp (**2.7× faster**), **+22.5%** 4-way throughput vs. Splash, **8.1 MB** install vs. 322 MB |
 | **[UltraCompress](https://github.com/michael-berardi/ultracompress)** | Built-in LLM session compaction | **96 ms vs. 67.5 s** (**703× faster**), **98.6% context cut**, **0 model calls ($0)**, searchable transcript |
 | **[Retex](https://github.com/michael-berardi/retex)** | Proprietary note databases | **413 KiB** binary, **4.17 ms** warm recall over 500 Markdown notes, **130 proved, 0 unproved** contracts |
 
@@ -29,7 +30,7 @@ The code is open. The benchmarks run stock against upstream defaults. Every raw 
 
 **Native speed, memory safety, and compile-time contract proofs — with no garbage collector and no lifetime annotations.**
 
-Clack won **23 of 23 benchmarks** against C, Rust, Go, Swift, and Blood on Apple silicon. On 50,000 JSON + SHA-256 iterations it runs in **10.9 ms** vs. 28.6 ms in Rust LTO (**2.6× faster**) and 132 ms in Python (**12× faster**), rebuilds in **28.4 ms** vs. 1,826 ms (**64× faster**), compiles to a **68.1 KiB** stripped binary, and installs 200 packages in **52 ms** vs. 211 ms in Bun. Gauss, Carl, UltraCompress, Retex, Bezel, Clackium, and ClackTerm are built on it. [Read the benchmarks](https://github.com/michael-berardi/clack/blob/main/docs/guide.md#measured)
+Clack won **23 of 23 benchmarks** against C, Rust, Go, Swift, and Blood on Apple silicon. On 50,000 JSON + SHA-256 iterations it runs in **10.9 ms** vs. 28.6 ms in Rust LTO (**2.6× faster**) and 132 ms in Python (**12× faster**), rebuilds in **28.4 ms** vs. 1,826 ms (**64× faster**), compiles to a **68.1 KiB** stripped binary, and installs 200 packages in **52 ms** vs. 211 ms in Bun. Gauss, Carl, UltraCompress, Retex, Bezel, Clackium, ClackTerm, and Jet are built on it. [Read the benchmarks](https://github.com/michael-berardi/clack/blob/main/docs/guide.md#measured)
 
 ### [Gauss](https://github.com/michael-berardi/gauss)
 
@@ -96,6 +97,9 @@ A warm arm64 container ran `uname -m` in **12.6 ms** versus **210 ms** on stock 
 Run small 64-bit console programs, inspect their Windows imports and capture a simple window without installing Windows. PicoSoft interprets x86-64 instructions and runs ARM64 code directly on Apple silicon.
 
 ## Speed, disk, and local inference
+
+**[Jet](https://paretocybernetics.com/projects/jet/) · Qwen4-35B-A3B on your own Mac at 186 tokens per second**\
+Jet 0.1.0 writes prose **2.7× faster** than stock llama.cpp and refactors code **8.6× faster** (**611 tok/s**), serves four streams at **446 tok/s** vs. 364 in stock Splash, and starts in **6 s** from an **8.1 MB** install. Jet and Splash use a DFlash2 draft; stock llama.cpp has no support for it. OpenAI and Anthropic APIs, M5 or later Macs. [See the benchmarks](https://github.com/michael-berardi/jet/blob/main/docs/benchmarks.md)
 
 **[Smart Build](https://github.com/michael-berardi/smart-build) · Stop parallel coding agents from freezing your Mac**\
 A 400 KB fair FIFO build queue with zero background daemons: wrap your existing build command so concurrent agents take turns cleanly without starving your desktop.
