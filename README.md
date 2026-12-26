@@ -41,6 +41,12 @@ Tests only cover the cases you thought of. In Clack, you write what a function n
 
 If you can build a web page, you can build a small app for Mac, Windows or Linux with a little Clack code, and you do not ship a whole browser inside it. On the same Mac, the first build of the starter app took 1.5 seconds, against 65 seconds for Tauri 2, and its window opened in a little more than half the time. The app is about 370 KB instead of 4 MB, and it leaves no build files behind, where Tauri left almost 1 GB. UltraVox, Good Night and Skribi, below, are made with it. [See the test](https://github.com/michael-berardi/bezel/blob/main/docs/guide.md#measured-benchmarks-bezel-vs-tauri-2-apple-silicon-arm64)
 
+### [Clackium](https://github.com/michael-berardi/clackium)
+
+**A small, fast web browser for you and your agents, in 1.5 MB.**
+
+Agents and tests often run headless Chrome, which is heavy and does not have your logins. Clackium is written in Clack, with a desktop browser for Mac and a headless version your agent can drive. It can borrow your logins from Chrome, so you do not sign in again. On the same Mac, it takes 1.5 MB on disk against 1.5 GB for Chrome. A screenshot from a cold start took 257 ms and 51 MB of memory, against 463 ms and 67 MB. [See the test](https://github.com/michael-berardi/clackium/blob/main/docs/BENCHMARKS.md)
+
 ## Get more from your coding agent
 
 **[Steak Pi](https://github.com/michael-berardi/steak-pi) · Big coding jobs, split up, tested and finished**\
