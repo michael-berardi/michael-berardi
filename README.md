@@ -86,6 +86,14 @@ Stores your agent's live task state — done, active, next, and blocked with rea
 **[UltraTerm Subagent Protocol (USAP)](https://github.com/michael-berardi/ultraterm-subagent-protocol) · Multi-agent coordination without file collisions or fake "done" reports**\
 A zero-runtime plain-text protocol enforcing single-writer file ownership, right-sized model delegation, and mandatory parent verification before work counts as finished.
 
+## Cross-platform testing
+
+**[Linack](https://paretocybernetics.com/projects/linack/) · Linux containers on Apple silicon**\
+A warm arm64 container ran `uname -m` in **12.6 ms** versus **210 ms** on stock Colima. For a single command, the entire VM starts and exits in **473 ms** with the image cached.
+
+**[PicoSoft](https://paretocybernetics.com/projects/picosoft/) · Test Windows builds on a Mac**\
+Run small 64-bit console programs, inspect their Windows imports and capture a simple window without installing Windows. PicoSoft interprets x86-64 instructions and runs ARM64 code directly on Apple silicon.
+
 ## Speed, disk, and local inference
 
 **[Smart Build](https://github.com/michael-berardi/smart-build) · Stop parallel coding agents from freezing your Mac**\
