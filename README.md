@@ -13,7 +13,7 @@ I build free, local-first tools at [Pareto Cybernetics](https://paretocybernetic
 |---|---|---|
 | **[Clack](https://github.com/michael-berardi/clack)** | Rust, Go, C, Python | **23/23 benchmark wins**, **64× faster rebuilds** than Rust LTO, **68 KiB** JSON CLI, compile-time contract proofs |
 | **[Bezel](https://github.com/michael-berardi/bezel)** | Electron, Tauri 2 | **1.5 s first builds** vs. 65 s Tauri (**43× faster**), **371 KB** app, **0 MB** build debris |
-| **[Clackium](https://github.com/michael-berardi/clackium)** | Chrome, Headless Chromium | **2.0 MB** total vs. 1.5 GB Chrome (**750× smaller**), **2× faster** cold screenshots, standalone Web Apps |
+| **[Clackium](https://github.com/michael-berardi/clackium)** | Chrome, Headless Chromium | **2.4 MB** total vs. 1.5 GB Chrome (**625× smaller**), **2.3× faster** cold screenshots (**53% less RAM**), standalone Web Apps |
 | **[ClackTerm](https://paretocybernetics.com/projects/clackterm/)** | iTerm2, xterm.js | **1.0 MB** Liquid Glass app vs. 277 MB iTerm2, **10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor |
 | **[Gauss](https://github.com/michael-berardi/gauss)** | Claude Code, heavy CLI agents | **53–58% lower cost** across short benchmarks (100% solved), **9.6× fewer** first-request tokens, **1.2 MB** binary |
 | **[UltraCompress](https://github.com/michael-berardi/ultracompress)** | Built-in LLM session compaction | **96 ms vs. 67.5 s** (**703× faster**), **98.6% context cut**, **0 model calls ($0)**, searchable transcript |
@@ -45,9 +45,9 @@ Ship standard HTML/CSS/JS with a Clack backend on the OS webview already on your
 
 ### [Clackium](https://github.com/michael-berardi/clackium)
 
-**Your Liquid Glass Mac browser and headless agent engine — together in 2.0 MB.**
+**Your Liquid Glass Mac browser and headless agent engine — together in 2.4 MB.**
 
-Built in Clack and Bezel, Clackium replaces 1.5 GB of Chromium with a **699 KB** macOS desktop browser and a **1.3 MB** headless engine (**750× smaller**). Install any site as a standalone macOS Web App in one click with zero Chromium, block ads natively, reuse Chrome logins via the local cookie bridge, or drive offscreen QA and WCAG audits. Against stock headless Chrome, cold screenshots finish in **288 ms vs. 565 ms** (**2× faster**), JS HTML uses **48% less RAM**, fast Markdown takes **39 ms**, and a 200-page crawl finishes in **221 ms**. [See the benchmarks](https://github.com/michael-berardi/clackium/blob/main/docs/BENCHMARKS.md)
+Built in Clack and Bezel, Clackium replaces 1.5 GB of Chromium with a **1.0 MB** macOS desktop browser and a **1.4 MB** headless engine (**625× smaller**). Install any site as a standalone macOS Web App in one click with zero Chromium, block ads natively, reuse Chrome logins via the local cookie bridge, or drive offscreen QA and WCAG audits. Against stock headless Chrome, cold screenshots finish in **275 ms vs. 624 ms** (**2.3× faster**, **53% less RAM**), JS HTML uses **51% less RAM**, fast Markdown takes **22 ms**, and a 200-page crawl finishes in **86 ms** (~2,300 pages/sec). [See the benchmarks](https://github.com/michael-berardi/clackium/blob/main/docs/BENCHMARKS.md)
 
 ### [UltraCompress](https://github.com/michael-berardi/ultracompress)
 
