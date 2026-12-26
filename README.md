@@ -43,9 +43,9 @@ If you can build a web page, you can build a small app for Mac, Windows or Linux
 
 ### [Clackium](https://github.com/michael-berardi/clackium)
 
-**A small, fast web browser for you and your agents, in 1.5 MB.**
+**A small, fast web browser for you and your agents, in 2 MB.**
 
-Agents and tests often run headless Chrome, which is heavy and does not have your logins. Clackium is written in Clack, with a desktop browser for Mac and a headless version your agent can drive. It can borrow your logins from Chrome, so you do not sign in again. On the same Mac, it takes 1.5 MB on disk against 1.5 GB for Chrome. A screenshot from a cold start took 257 ms and 51 MB of memory, against 463 ms and 67 MB. [See the test](https://github.com/michael-berardi/clackium/blob/main/docs/BENCHMARKS.md)
+Agents and tests often run headless Chrome, which is heavy and does not have your logins. Clackium 0.2.0 is written in Clack and Bezel, with a minimalist Liquid Glass desktop browser for Mac and a headless version your agent can drive. It installs sites as standalone web apps in one click, with no Chromium inside, blocks ads and trackers, darkens pages automatically and can borrow your logins from Chrome. It takes 2.0 MB on disk (a 699 KB desktop app and a 1.3 MB headless engine) against 1.5 GB for Chrome. On Apple silicon, against stock headless Chrome, a cold screenshot took 288 ms and 59.3 MiB of memory, against 565 ms and 64.3 MiB. HTML with JavaScript took 559 ms and 30.6 MiB, against 962 ms and 59.4 MiB. Fast Markdown took 39 ms. [See the test](https://github.com/michael-berardi/clackium#readme)
 
 ## Get more from your coding agent
 
