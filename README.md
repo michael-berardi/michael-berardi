@@ -14,7 +14,7 @@ I build free, local-first tools at [Pareto Cybernetics](https://paretocybernetic
 | **[Clack](https://github.com/michael-berardi/clack)** | Rust, Go, C, Python | **23/23 benchmark wins**, **64× faster rebuilds** than Rust LTO, **68 KiB** JSON CLI, compile-time contract proofs |
 | **[Bezel](https://github.com/michael-berardi/bezel)** | Electron, Tauri 2 | **1.5 s first builds** vs. 65 s Tauri (**43× faster**), **371 KB** app, **0 MB** build debris |
 | **[Clackium](https://github.com/michael-berardi/clackium)** | Chrome, Headless Chromium | **2.0 MB** total vs. 1.5 GB Chrome (**750× smaller**), **2× faster** cold screenshots, standalone Web Apps |
-| **[ClackTerm](https://paretocybernetics.com/projects/clackterm/)** | iTerm2, xterm.js | **974 KB** whole app vs. 277 MB iTerm2, **1.9× as fast** as xterm.js on plain text, **261 ms** to a shell prompt |
+| **[ClackTerm](https://paretocybernetics.com/projects/clackterm/)** | iTerm2, xterm.js | **1.0 MB** Liquid Glass app vs. 277 MB iTerm2, **10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor |
 | **[Gauss](https://github.com/michael-berardi/gauss)** | Claude Code, heavy CLI agents | **53–58% lower cost** across short benchmarks (100% solved), **9.6× fewer** first-request tokens, **1.2 MB** binary |
 | **[UltraCompress](https://github.com/michael-berardi/ultracompress)** | Built-in LLM session compaction | **96 ms vs. 67.5 s** (**703× faster**), **98.6% context cut**, **0 model calls ($0)**, searchable transcript |
 | **[Retex](https://github.com/michael-berardi/retex)** | Proprietary note databases | **413 KiB** binary, **4.17 ms** warm recall over 500 Markdown notes, **130 proved, 0 unproved** contracts |
@@ -119,8 +119,8 @@ Lets agents inspect sibling terminals, send durable notes, and hand work across 
 
 ## Native apps and local-first tools
 
-**[ClackTerm](https://paretocybernetics.com/projects/clackterm/) · A complete Mac terminal in under 1 MB**\
-Tabs, split panes, truecolor, and searchable scrollback on a native Clack engine that reads plain text at **326 MB/s** vs. 174 MB/s in xterm.js. UltraTerm runs on the same engine.
+**[ClackTerm](https://paretocybernetics.com/projects/clackterm/) · Native macOS Liquid Glass terminal in 1.0 MB**\
+**10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor (**1,164 MB/s**), **6.4×** on mixed logs (**814 MB/s**), and **3.0×** on wide CJK (**802 MB/s**), with frosted `hudWindow` chrome, per-theme opacity, and drag-to-Applications `.dmg` install. UltraTerm runs on the same engine.
 
 **[Skribi](https://github.com/michael-berardi/skribi) · Distraction-free native Mac Markdown reader and writer in under 400 KB**\
 Opens an entire book as one fluid page in warm paper or true black, stores plain files you own, requires zero accounts, and never touches the network.
