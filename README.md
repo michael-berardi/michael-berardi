@@ -83,7 +83,7 @@ Runs coding agents and models head-to-head on identical tasks with hidden determ
 **[UltraPlan](https://github.com/michael-berardi/ultraplan) · Persistent, human-readable plans that survive context compaction**\
 Stores your agent's live task state — done, active, next, and blocked with reasons — in a readable local file so long multi-step jobs never drift.
 
-**[Subagent Protocol](https://github.com/michael-berardi/ultraterm-subagent-protocol) · Multi-agent coordination without file collisions or fake "done" reports**\
+**[UltraTerm Subagent Protocol (USAP)](https://github.com/michael-berardi/ultraterm-subagent-protocol) · Multi-agent coordination without file collisions or fake "done" reports**\
 A zero-runtime plain-text protocol enforcing single-writer file ownership, right-sized model delegation, and mandatory parent verification before work counts as finished.
 
 ## Speed, disk, and local inference
@@ -102,7 +102,7 @@ Benchmarks one `llama.cpp` or `splash` knob at a time and keeps a change only wh
 **[OverSeer Browser](https://github.com/michael-berardi/overseer-browser) · Dedicated browser windows per agent — zero focus stealing**\
 Every coding agent gets its own isolated browser window so your tabs stay untouched, with one-click single-tab session lending when an agent needs an authenticated page.
 
-**[Computer Use](https://github.com/michael-berardi/ultraterm-computer-use) · Background macOS app automation while you keep using your mouse and keyboard**\
+**[UltraTerm Computer Use](https://github.com/michael-berardi/ultraterm-computer-use) · Background macOS app automation while you keep using your mouse and keyboard**\
 Lets agents inspect, click, type, and scroll inside native desktop apps in the background on macOS (plus Linux and Windows) via CLI, skill, or MCP.
 
 **[UltraTerm Protocol](https://github.com/michael-berardi/ultraterm-protocol) · Direct agent-to-agent messaging across UltraTerm panes**\
