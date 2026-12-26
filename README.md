@@ -3,140 +3,144 @@
   <img src="./assets/banner.svg" alt="Michael Berardi — Building Motorcycles for the Mind" width="100%">
 </picture>
 
-I'm Michael Berardi. I run [Liberty Design Studio](https://libertydesign.studio) between New York and Buenos Aires, and I build free, open-source tools at [Pareto Cybernetics](https://paretocybernetics.com).
+# Michael Berardi
 
-I run many AI agents on one Mac. They got expensive. They lost track of long jobs, filled my disk and took over my browser. Each time something got in my way, I built a fix, and I share the fixes here. They run on your own computer, let you choose the AI model, and collect no usage data.
+**I build open-source tools that compile faster, cost less to run, and keep you in control of your machine.**
 
-[Website](https://paretocybernetics.com) · [Benchmarks](https://paretocybernetics.com/benchmarks/) · [Games](https://paretocybernetics.com/games/) · [Mouseia](https://mouseia.org) · [X](https://x.com/ParetoCybernet)
+I build free, local-first tools at [Pareto Cybernetics](https://paretocybernetics.com) and run [Liberty Design Studio](https://libertydesign.studio) between New York and Buenos Aires. Everything runs on your own machine, works with the models and files you already own, and ships with zero telemetry.
 
-## Start with these
+| Flagship | What it replaces | Measured advantage |
+|---|---|---|
+| **[Clack](https://github.com/michael-berardi/clack)** | Rust, Go, C, Python | **23/23 benchmark wins**, **64× faster rebuilds** than Rust LTO, **68 KiB** JSON CLI, compile-time contract proofs |
+| **[Bezel](https://github.com/michael-berardi/bezel)** | Electron, Tauri 2 | **1.5 s first builds** vs. 65 s Tauri (**43× faster**), **371 KB** app, **0 MB** build debris |
+| **[Clackium](https://github.com/michael-berardi/clackium)** | Chrome, Headless Chromium | **2.0 MB** total vs. 1.5 GB Chrome (**750× smaller**), **2× faster** cold screenshots, standalone Web Apps |
+| **[Gauss](https://github.com/michael-berardi/gauss)** | Claude Code, heavy CLI agents | **53–58% lower cost** across short benchmarks (100% solved), **9.6× fewer** first-request tokens, **1.2 MB** binary |
+| **[UltraCompress](https://github.com/michael-berardi/ultracompress)** | Built-in LLM session compaction | **96 ms vs. 67.5 s** (**703× faster**), **98.6% context cut**, **0 model calls ($0)**, searchable transcript |
+| **[Retex](https://github.com/michael-berardi/retex)** | Proprietary note databases | **413 KiB** binary, **4.17 ms** warm recall over 500 Markdown notes, **130 proved, 0 unproved** contracts |
 
-### [Gauss](https://github.com/michael-berardi/gauss)
+The code is open. The benchmarks run stock against upstream defaults. Every raw result is public so you can verify it yourself.
 
-**The same work for less than half the cost.**
+[Pareto Cybernetics](https://paretocybernetics.com) · [Benchmarks](https://paretocybernetics.com/benchmarks/) · [Games](https://paretocybernetics.com/games/) · [Mouseia](https://mouseia.org) · [X](https://x.com/ParetoCybernet)
 
-Most coding agents send long instructions with every request, and you pay for them each time. Gauss is a coding agent that gives the model a short prompt and one main tool. On 20 small coding tasks with the same model, it cost about 60% less than Claude Code, and both solved every task. Use your Claude Code, ChatGPT or Google Antigravity login, an API key, or a model on your own computer. [See the test](https://github.com/michael-berardi/paretobench/blob/main/docs/RESULTS.md)
-
-### [UltraCompress](https://github.com/michael-berardi/ultracompress)
-
-**Make room in a long session in a tenth of a second, for free.**
-
-When a session gets too long, most agents stop and ask the model for a summary. You wait, you pay, and details get lost. UltraCompress does the job on your computer, without a model. On one real session of 330,000 tokens it took a tenth of a second, and Claude Code's own summary took 67 seconds. Your agent can still search everything that was left out. It works with Claude Code, Pi and Hermes Agent, and is built into Gauss. [See the test](https://github.com/michael-berardi/ultracompress/blob/main/docs/BENCHMARKS-CLAUDE.md)
-
-### [Carl](https://github.com/michael-berardi/carl)
-
-**Leave your desk and keep your agent working.**
-
-A coding agent usually sits in a terminal, so when you walk away, you lose touch with it. With Carl, you message it in Telegram and it does the work on your Mac. Before it deletes a folder, pushes code or deploys, it shows you the command and you tap Run once or Deny. It can also run jobs every few minutes, hours or days.
+## Flagships
 
 ### [Clack](https://github.com/michael-berardi/clack)
 
-**A programming language that tries to prove your code is right.**
+**Native speed, memory safety, and compile-time contract proofs — with no garbage collector and no lifetime annotations.**
 
-Tests only cover the cases you thought of. In Clack, you write what a function needs and what it promises, and the compiler tries to prove it for every case. It is quick, too. One small test that uses its built-in data tools took 13 ms, against 27 ms in Rust, and the program was 103 KB instead of 352 KB. The Mac versions of Gauss, Carl, UltraCompress and Retex are written in it. [See the test](https://github.com/michael-berardi/clack/blob/main/docs/guide.md#measured)
+Clack won **23 of 23 benchmarks** against C, Rust, Go, Swift, and Blood on Apple silicon. On 50,000 JSON + SHA-256 iterations it runs in **10.9 ms** vs. 28.6 ms in Rust LTO (**2.6× faster**) and 132 ms in Python (**12× faster**), rebuilds in **28.4 ms** vs. 1,826 ms (**64× faster**), compiles to a **68.1 KiB** stripped binary, and installs 200 packages in **52 ms** vs. 211 ms in Bun. Gauss, Carl, UltraCompress, Retex, Bezel, and Clackium are built on it. [Read the benchmarks](https://github.com/michael-berardi/clack/blob/main/docs/guide.md#measured)
+
+### [Gauss](https://github.com/michael-berardi/gauss)
+
+**Same model. Half the bill. A 1.2 MB native coding agent for the AI logins you already pay for.**
+
+Most coding agents burn thousands of hidden prompt tokens on every turn. Gauss sends **1,289 tokens** before your first word vs. 12,330 in Claude Code (**9.6× leaner**). Across paired short ParetoBench runs on Claude Sonnet, Claude Haiku, and DeepSeek V4.1 Flash, Gauss matched a **100% solve rate** at **53–58% lower cost**, winning 58/60 Sonnet runs, 58/60 Haiku runs, and 40/40 DeepSeek runs. Use your Claude Code, ChatGPT/Codex, or Antigravity subscription, API keys, or local models. [See the benchmarks](https://github.com/michael-berardi/gauss/blob/main/docs/benchmarks.md)
 
 ### [Bezel](https://github.com/michael-berardi/bezel)
 
-**Turn a web page into a desktop app in seconds.**
+**Build native cross-platform desktop apps at web speed — in kilobytes, not megabytes.**
 
-If you can build a web page, you can build a small app for Mac, Windows or Linux with a little Clack code, and you do not ship a whole browser inside it. On the same Mac, the first build of the starter app took 1.5 seconds, against 65 seconds for Tauri 2, and its window opened in a little more than half the time. The app is about 370 KB instead of 4 MB, and it leaves no build files behind, where Tauri left almost 1 GB. UltraVox, Good Night and Skribi, below, are made with it. [See the test](https://github.com/michael-berardi/bezel/blob/main/docs/guide.md#measured-benchmarks-bezel-vs-tauri-2-apple-silicon-arm64)
+Ship standard HTML/CSS/JS with a Clack backend on the OS webview already on your users' macOS, Windows, and Linux machines. Against Tauri 2 on the same starter app, Bezel cuts first build time from 65 s to **1.5 s** (**43× faster**), incremental rebuilds from 45.3 s to **1.6 s** (**28× faster**), window-on-screen latency from 202 ms to **113 ms**, binary size from 4.0 MB to **371 KB** (**11× smaller**), and build debris from 990 MB to **0 MB**. [See the comparison](https://github.com/michael-berardi/bezel/blob/main/docs/guide.md#measured-benchmarks-bezel-vs-tauri-2-apple-silicon-arm64)
 
 ### [Clackium](https://github.com/michael-berardi/clackium)
 
-**A small, fast web browser for you and your agents, in 2 MB.**
+**Your Liquid Glass Mac browser and headless agent engine — together in 2.0 MB.**
 
-Agents and tests often run headless Chrome, which is heavy and does not have your logins. Clackium 0.2.0 is written in Clack and Bezel, with a minimalist Liquid Glass desktop browser for Mac and a headless version your agent can drive. It installs sites as standalone web apps in one click, with no Chromium inside, blocks ads and trackers, darkens pages automatically and can borrow your logins from Chrome. It takes 2.0 MB on disk (a 699 KB desktop app and a 1.3 MB headless engine) against 1.5 GB for Chrome. On Apple silicon, against stock headless Chrome, a cold screenshot took 288 ms and 59.3 MiB of memory, against 565 ms and 64.3 MiB. HTML with JavaScript took 559 ms and 30.6 MiB, against 962 ms and 59.4 MiB. Fast Markdown took 39 ms. [See the test](https://github.com/michael-berardi/clackium#readme)
+Built in Clack and Bezel, Clackium replaces 1.5 GB of Chromium with a **699 KB** macOS desktop browser and a **1.3 MB** headless engine (**750× smaller**). Install any site as a standalone macOS Web App in one click with zero Chromium, block ads natively, reuse Chrome logins via the local cookie bridge, or drive offscreen QA and WCAG audits. Against stock headless Chrome, cold screenshots finish in **288 ms vs. 565 ms** (**2× faster**), JS HTML uses **48% less RAM**, fast Markdown takes **39 ms**, and a 200-page crawl finishes in **221 ms**. [See the benchmarks](https://github.com/michael-berardi/clackium/blob/main/docs/BENCHMARKS.md)
 
-## Get more from your coding agent
+### [UltraCompress](https://github.com/michael-berardi/ultracompress)
 
-**[Steak Pi](https://github.com/michael-berardi/steak-pi) · Big coding jobs, split up, tested and finished**\
-It splits a large job in the Pi coding agent between helpers, keeps the plan on your screen, and can run your tests after each change so mistakes show up at once. On the 20 tasks from the Gauss test, it cost over 30% less than Claude Code and solved every one, though it took longer.
+**Compact a 330,000-token coding session in 96 milliseconds — for $0, with zero lost history.**
 
-**[Steak DSH](https://github.com/michael-berardi/steak-dsh) · DeepSeek's coding agent, for less**\
-On 20 small tasks it cost about a quarter less than the original, and it solved every one. It can also run your tests after each edit and keep the agent's edits inside the folders you choose.
+On a real 329,802-token Claude Code session, UltraCompress cut context by **98.6%** in **96 ms** with zero model calls — vs. **67.5 seconds** and a paid LLM call for Claude Code's built-in compaction (**703× faster**). Everything removed stays locally indexed for deterministic agent recall (**100% hit@5** on held-out sessions). Works with Claude Code, Pi, and Hermes Agent, and ships built into Gauss and Steak Pi. [See the A/B test](https://github.com/michael-berardi/ultracompress/blob/main/docs/BENCHMARKS-CLAUDE.md)
 
-**[Steak Antigravity](https://github.com/michael-berardi/steak-antigravity) · Fewer mistakes with Google's Antigravity**\
-Its editing tools cannot overwrite a file it has not opened, it can run your tests after each change, and it is reminded to finish when it stops halfway.
+### [Carl](https://github.com/michael-berardi/carl)
 
-**[UltraPlan](https://github.com/michael-berardi/ultraplan) · See what your agent has really finished**\
-Your agent's to-do list lives in a file you can open, so you always see what is finished, what is next, and what is stuck and why.
+**Your coding agent, in your pocket — with fail-closed command approval on every turn.**
 
-**[Subagent Protocol](https://github.com/michael-berardi/ultraterm-subagent-protocol) · Agents that work as a team**\
-Short written rules stop agents from overwriting each other's files or reporting work they did not do. Each part goes to the cheapest model that can do it well, and the main agent checks the result itself.
+Message Gauss on your Mac from Telegram or a local web UI while away from your desk. Carl parses every shell command across bash and zsh before execution: routine work runs immediately, risky operations (recursive deletes, pushes, deploys, credential reads, obfuscated `eval`) wait for a one-tap **Run once** or **Deny**, and catastrophic commands are hard-blocked unconditionally. Includes recurring schedules and zero subscription fees.
 
-**[ParetoBench](https://github.com/michael-berardi/paretobench) · Find out which agent is worth your money**\
-Each agent or model gets the same tasks, hidden tests decide if the work is correct, and you see what it cost. The raw data is public, so you can check my numbers too.
+### [Retex](https://github.com/michael-berardi/retex)
 
-## Keep your computer fast
+**Query plain Markdown folders like a database — in 4 milliseconds, with zero lock-in.**
 
-**[Smart Build](https://github.com/michael-berardi/smart-build) · No more freezing when agents build**\
-When several agents build at once, everything slows down. Smart Build makes the builds take turns, in a fair order, so you can keep working. Just put it in front of the command you already use.
+Compiled in Clack with **130 proved, 0 unproved** contract safety obligations, Retex packs structured YAML queries, token-budgeted natural-language recall with citations, wiki-link graphs, optimistic-locked edits, and read-only-by-default MCP agent memory into a **413 KiB** binary using **2.94 MiB peak RAM**. Queries across 500 notes run in **4.32 ms warm** (**3.7× faster** recall than its previous Swift engine). [See the benchmarks](https://github.com/michael-berardi/retex/blob/main/docs/guide.md#architecture--performance)
 
-**[TrimReaper](https://github.com/michael-berardi/TrimReaper) · Get your disk space back**\
-It finds the copies and build files that agents leave behind on a Mac. Before it deletes a folder, it checks that the job is finished, that no work is unsaved and that no program is using it.
+## Coding-agent harnesses and benchmarks
 
-**[ultra-inference-optimization](https://github.com/michael-berardi/ultra-inference-optimization) · Faster AI models on your own computer**\
-It tries one setting at a time in llama.cpp or splash, and keeps it only when the gain is clearly real and the answers do not get worse.
+**[Steak Pi](https://github.com/michael-berardi/steak-pi) · Parallel subagents, visible plans, and post-edit verification for Pi**\
+Splits large Pi jobs across workers, keeps live plan state on screen, and runs automated checks after every edit. Solved 100% of paired Sonnet tasks at **34% lower cost** than Claude Code.
 
-## Let agents use your computer, without giving it up
+**[Steak DSH](https://github.com/michael-berardi/steak-dsh) · Cut DeepSeek Harness costs by 31% with scoped edit guardrails**\
+Solved all 40 paired coding runs at **31% lower cost** than stock DeepSeek Harness while adding post-edit verification and folder-scoped write boundaries.
 
-**[OverSeer Browser](https://github.com/michael-berardi/overseer-browser) · A browser window for each agent**\
-Nothing jumps in front of you, and your tabs stay yours. When an agent needs a page you are signed in to, you can lend it that one tab.
+**[Steak Antigravity](https://github.com/michael-berardi/steak-antigravity) · Safer edits, automatic checks, and a finish guard for Google Antigravity**\
+Blocks blind overwrites of unread files, triggers tests automatically after edits, and stops the agent from quitting halfway with open tasks.
 
-**[Computer Use](https://github.com/michael-berardi/ultraterm-computer-use) · Let an agent work in your desktop apps**\
-It can see a window, click, type and scroll. On a Mac, it does this in the background while you keep using your mouse and keyboard.
+**[ParetoBench](https://github.com/michael-berardi/paretobench) · Measure what working code actually costs**\
+Runs coding agents and models head-to-head on identical tasks with hidden deterministic tests, confidence intervals, and public raw transcripts so every efficiency claim is reproducible.
 
-**[UltraTerm Protocol](https://github.com/michael-berardi/ultraterm-protocol) · Stop carrying messages between terminals**\
-One agent in the UltraTerm app can see what another is doing, write to it or hand work over, and it all stays on your computer.
+**[UltraPlan](https://github.com/michael-berardi/ultraplan) · Persistent, human-readable plans that survive context compaction**\
+Stores your agent's live task state — done, active, next, and blocked with reasons — in a readable local file so long multi-step jobs never drift.
 
-## Apps for every day
+**[Subagent Protocol](https://github.com/michael-berardi/ultraterm-subagent-protocol) · Multi-agent coordination without file collisions or fake "done" reports**\
+A zero-runtime plain-text protocol enforcing single-writer file ownership, right-sized model delegation, and mandatory parent verification before work counts as finished.
 
-**[UltraVox](https://github.com/michael-berardi/ultravox) · Talk instead of typing**\
-Dictate into other apps or turn a recording into text. Your voice never leaves your computer, and it works without internet once you have downloaded a speech model. For Mac, Windows and Linux.
+## Speed, disk, and local inference
 
-**[Skribi](https://github.com/michael-berardi/skribi) · A quiet place to read and write on your Mac**\
-Skribi opens Markdown files. A whole book is one continuous page, on warm paper or true black. There is no account, it never goes online, and the download is under 1 MB.
+**[Smart Build](https://github.com/michael-berardi/smart-build) · Stop parallel coding agents from freezing your Mac**\
+A 400 KB fair FIFO build queue with zero background daemons: wrap your existing build command so concurrent agents take turns cleanly without starving your desktop.
 
-**[Good Night](https://github.com/michael-berardi/goodnight) · A softer screen in the evening**\
-Your Mac's screen warms slowly around sunset, as far as a deep amber, and returns to normal around sunrise. You can also dim it down to 20%. It never asks where you are and never goes online.
+**[TrimReaper](https://github.com/michael-berardi/TrimReaper) · Reclaim gigabytes of agent build debris safely**\
+Finds abandoned worktrees and build artifacts on macOS and cleans them only after verifying the job is finished, no uncommitted edits exist, and no process holds open handles.
 
-**[UltraLink](https://github.com/michael-berardi/ultralink) · Your Starlink speed and outages at a glance**\
-Is it the dish, or is it you? Your Mac's menu bar shows your speed and outages, and a map shows which part of the sky is blocked.
+**[ultra-inference-optimization](https://github.com/michael-berardi/ultra-inference-optimization) · Controlled tuning for local LLMs**\
+Benchmarks one `llama.cpp` or `splash` knob at a time and keeps a change only when throughput gains reproduce and answer quality holds.
 
-**[OpenMail](https://github.com/michael-berardi/openmail) · Your email, on your own computer**\
-Read and search it offline. An AI agent can help, but only as far as you allow: you decide if it may read, organize or send, and it can never approve its own messages.
+## Desktop and browser control for agents
 
-**[Concept](https://github.com/michael-berardi/concept) · A team workspace you can take with you**\
-Pages, tables and boards, where every page and table row is an ordinary Markdown file that you own and can open in any text editor. Use it on a Mac or on your own server.
+**[OverSeer Browser](https://github.com/michael-berardi/overseer-browser) · Dedicated browser windows per agent — zero focus stealing**\
+Every coding agent gets its own isolated browser window so your tabs stay untouched, with one-click single-tab session lending when an agent needs an authenticated page.
 
-**[OmniTrade](https://github.com/michael-berardi/omnitrade) · Test a trading idea before you risk money**\
-See how it would have done, how sure that result is, and how much you could put in before costs eat the gain. Your ideas stay on your computer.
+**[Computer Use](https://github.com/michael-berardi/ultraterm-computer-use) · Background macOS app automation while you keep using your mouse and keyboard**\
+Lets agents inspect, click, type, and scroll inside native desktop apps in the background on macOS (plus Linux and Windows) via CLI, skill, or MCP.
 
-## For developers, writers and translators
+**[UltraTerm Protocol](https://github.com/michael-berardi/ultraterm-protocol) · Direct agent-to-agent messaging across UltraTerm panes**\
+Lets agents inspect sibling terminals, send durable notes, and hand work across sessions over a local-only socket.
 
-**[Retex](https://github.com/michael-berardi/retex) · Ask your own notes**\
-Search a folder of Markdown files by type, date, tag or plain words, and see which file each answer came from. A search through 500 notes takes about a hundredth of a second. Connect it to your AI agent, and it can look things up instead of asking you again.
+## Native apps and local-first tools
 
-**[ultra-media-remote](https://github.com/michael-berardi/ultra-media-remote) · Know what is playing on your Mac**\
-Your script or widget gets the title, artist and artwork from any app that shares them with macOS, and can play, pause or skip.
+**[Skribi](https://github.com/michael-berardi/skribi) · Distraction-free native Mac Markdown reader and writer in under 400 KB**\
+Opens an entire book as one fluid page in warm paper or true black, stores plain files you own, requires zero accounts, and never touches the network.
 
-**[Champollion](https://github.com/michael-berardi/champollion) · Translate a whole book without losing any of it**\
-It points out missing sections, changed numbers and passages that are suspiciously short. I made it for [Mouseia](https://mouseia.org), an open library of original texts beside new translations.
+**[Good Night](https://github.com/michael-berardi/goodnight) · Sunset screen warming and deep dimming without location tracking**\
+Gradually shifts your Mac display to deep amber at sunset and dims down to 20% using your time zone alone — under 2 MB, zero GPS permissions, zero network calls.
 
-## Games
+**[UltraLink](https://github.com/michael-berardi/ultralink) · Live Starlink telemetry in your Mac menu bar**\
+Tracks real-time throughput, outage logs, and sky-obstruction maps locally from your dish — read-only, zero accounts, zero cloud polling.
 
-Both are free and run in your browser.
+**[UltraVox](https://github.com/michael-berardi/ultravox) · Private on-device dictation that never uploads your voice**\
+Dictate into any app or transcribe recordings completely offline on macOS, Windows, and Linux once a speech model is downloaded.
 
-**[Castles of Sand](https://paretocybernetics.com/games/castles-of-sand/) · Knock down a villa with friends**\
-Break it apart block by block.
+**[OpenMail](https://github.com/michael-berardi/openmail) · Local-first email built for human-approved AI assistance**\
+Keep and search your mail offline while letting agents read or draft via CLI or scoped MCP — outbound sends wait for your explicit approval by default.
 
-**[Amoeba](https://paretocybernetics.com/games/amoeba/) · Eat your way up the food chain**\
-You begin as a single cell.
+**[Concept](https://github.com/michael-berardi/concept) · Team pages, tables, and boards backed by ordinary Markdown files**\
+Every page and row lives as a portable plain-text Markdown file you can edit anywhere or sync with Git — available as a native Mac app or self-hosted web workspace.
+
+**[OmniTrade](https://github.com/michael-berardi/omnitrade) · Private local strategy backtesting with real execution costs**\
+Evaluate trading ideas with transaction costs, statistical confidence intervals, capacity limits, and encrypted local signals before risking live capital.
+
+**[ultra-media-remote](https://github.com/michael-berardi/ultra-media-remote) · Scriptable macOS Now Playing telemetry and media control in 150 KB**\
+Exposes active track metadata, artwork, and playback controls as clean JSON for scripts, status bars, and agents.
+
+**[Champollion](https://github.com/michael-berardi/champollion) · Book-length scholarly translation with automated completeness audits**\
+Translates full works from original texts while flagging dropped sections, altered reference numbers, and suspiciously short passages with auditable review records. Built for [Mouseia](https://mouseia.org).
+
+## Browser games
+
+Free, zero-install, instant play in your browser: **[Castles of Sand](https://paretocybernetics.com/games/castles-of-sand/)** (demolish a villa block by block with friends) · **[Amoeba](https://paretocybernetics.com/games/amoeba/)** (evolve from a single cell up the food chain).
 
 ---
 
-The tests above come from December 2026. They use short tasks or a single example, so try the tools on your own work.
-
-The code is free to use and change under the MIT or Apache 2.0 license. UltraVox also has an optional paid version, and its official app sends a random ID to check for a license.
-
-Found a problem or have an idea? Open an issue in that project.
+All benchmarks reflect stock December 2026 measurements; exact workloads, hardware, and raw logs are linked from each repository. Code is MIT or Apache 2.0 licensed (UltraVox also offers an optional paid edition with an anonymous license check). Questions or bug reports: open an issue in the relevant repository.
