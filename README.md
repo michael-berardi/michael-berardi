@@ -16,7 +16,7 @@ I build free, local-first tools at [Pareto Cybernetics](https://paretocybernetic
 | **[Clackium](https://github.com/michael-berardi/clackium)** | Chrome, Headless Chromium | **2.4 MB** total vs. 1.5 GB Chrome (**625× smaller**), **2.3× faster** cold screenshots (**53% less RAM**), standalone Web Apps |
 | **[ClackTerm](https://paretocybernetics.com/projects/clackterm/)** | iTerm2, xterm.js | **1.0 MB** Liquid Glass app vs. 277 MB iTerm2, **10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor |
 | **[Gauss](https://github.com/michael-berardi/gauss)** | Claude Code, heavy CLI agents | **53–58% lower cost** across short benchmarks (100% solved), **9.6× fewer** first-request tokens, **1.2 MB** binary |
-| **[Jet](https://paretocybernetics.com/projects/jet/)** | llama.cpp, Splash on M5 Macs | **163.2 tok/s** writing prose and **649.9 tok/s** on a repetitive Rust rename with Qwen4-35B-A3B, **8.1 MB** install |
+| **[Jet](https://paretocybernetics.com/projects/jet/)** | llama.cpp, Splash on M5 Macs | **308 tok/s** Python (**4.5× llama.cpp**, **+47% over Splash**), **680 tok/s** code refactor (**9.6×**), **5.2 s** start, **8.2 MB** install |
 | **[UltraCompress](https://github.com/michael-berardi/ultracompress)** | Built-in LLM session compaction | **96 ms vs. 67.5 s** (**703× faster**), **98.6% context cut**, **0 model calls ($0)**, searchable transcript |
 | **[Retex](https://github.com/michael-berardi/retex)** | Proprietary note databases | **413 KiB** binary, **4.17 ms** warm recall over 500 Markdown notes, **130 proved, 0 unproved** contracts |
 
@@ -99,7 +99,7 @@ Run small 64-bit console programs, inspect their Windows imports and capture a s
 ## Speed, disk, and local inference
 
 **[Jet](https://paretocybernetics.com/projects/jet/) · Run a 35B model on your own M5 Mac**\
-Jet 0.2 keeps speculative decoding on the GPU with common sampling settings. With `repeat_penalty=1.1`, greedy output was identical at **174.4 tok/s** versus **75.9** in Jet 0.1. In a separate three-run test on an M5 Max, Jet averaged **352.5 tok/s** across four streams. [Benchmarks](https://paretocybernetics.com/projects/jet/#comparison)
+Native Clack and Metal 4 engine for Qwen4-35B-A3B with DFlash2 speculative decoding, fused Q6_K LM head argmax, fused Q4_0 draft FFN, and full GPU sampling. On an M5 Max, Jet hits **308.0 tok/s** in Python (**4.5× llama.cpp**, **+47% over Splash**), **680.1 tok/s** refactoring Rust (**9.6×**), **390.5 tok/s** across four streams, **5,392 tok/s** prefill, and **5.2 s** startup from an **8.2 MB** install. [Benchmarks](https://paretocybernetics.com/projects/jet/#comparison)
 
 **[Smart Build](https://github.com/michael-berardi/smart-build) · Stop parallel coding agents from freezing your Mac**\
 A 400 KB fair FIFO build queue with zero background daemons: wrap your existing build command so concurrent agents take turns cleanly without starving your desktop.
