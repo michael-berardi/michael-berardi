@@ -16,7 +16,7 @@ I build free, local-first tools at [Pareto Cybernetics](https://paretocybernetic
 | **[Clackium](https://github.com/michael-berardi/clackium)** | Chrome, Headless Chromium | **2.4 MB** total vs. 1.5 GB Chrome (**625× smaller**), **2.3× faster** cold screenshots (**53% less RAM**), standalone Web Apps |
 | **[ClackTerm](https://paretocybernetics.com/projects/clackterm/)** | iTerm2, xterm.js | **1.0 MB** Liquid Glass app vs. 277 MB iTerm2, **10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor |
 | **[Gauss](https://github.com/michael-berardi/gauss)** | Claude Code, heavy CLI agents | **53–58% lower cost** across short benchmarks (100% solved), **9.6× fewer** first-request tokens, **1.2 MB** binary |
-| **[Jet](https://paretocybernetics.com/projects/jet/)** | llama.cpp, Splash on M5 Macs | **186 tok/s** on a 35B model vs. 69 in stock llama.cpp (**2.7× faster**), **+22.5%** 4-way throughput vs. Splash, **8.1 MB** install vs. 322 MB |
+| **[Jet](https://paretocybernetics.com/projects/jet/)** | llama.cpp, Splash on M5 Macs | **163.2 tok/s** writing prose and **649.9 tok/s** on a repetitive Rust rename with Qwen4-35B-A3B, **8.1 MB** install |
 | **[UltraCompress](https://github.com/michael-berardi/ultracompress)** | Built-in LLM session compaction | **96 ms vs. 67.5 s** (**703× faster**), **98.6% context cut**, **0 model calls ($0)**, searchable transcript |
 | **[Retex](https://github.com/michael-berardi/retex)** | Proprietary note databases | **413 KiB** binary, **4.17 ms** warm recall over 500 Markdown notes, **130 proved, 0 unproved** contracts |
 
@@ -98,8 +98,8 @@ Run small 64-bit console programs, inspect their Windows imports and capture a s
 
 ## Speed, disk, and local inference
 
-**[Jet](https://paretocybernetics.com/projects/jet/) · Qwen4-35B-A3B on your own Mac at 186 tokens per second**\
-Jet 0.1.0 writes prose **2.7× faster** than stock llama.cpp and refactors code **8.6× faster** (**611 tok/s**), serves four streams at **446 tok/s** vs. 364 in stock Splash, and starts in **6 s** from an **8.1 MB** install. Jet and Splash use a DFlash2 draft; stock llama.cpp has no support for it. OpenAI and Anthropic APIs, M5 or later Macs. [See the benchmarks](https://github.com/michael-berardi/jet/blob/main/docs/benchmarks.md)
+**[Jet](https://paretocybernetics.com/projects/jet/) · Run a 35B model on your own M5 Mac**\
+Jet 0.2 keeps speculative decoding on the GPU with common sampling settings. With `repeat_penalty=1.1`, greedy output was identical at **174.4 tok/s** versus **75.9** in Jet 0.1. In a separate three-run test on an M5 Max, Jet averaged **352.5 tok/s** across four streams. [Benchmarks](https://paretocybernetics.com/projects/jet/#comparison)
 
 **[Smart Build](https://github.com/michael-berardi/smart-build) · Stop parallel coding agents from freezing your Mac**\
 A 400 KB fair FIFO build queue with zero background daemons: wrap your existing build command so concurrent agents take turns cleanly without starving your desktop.
