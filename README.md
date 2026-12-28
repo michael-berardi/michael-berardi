@@ -13,6 +13,7 @@ I build free, local-first tools at [Pareto Cybernetics](https://paretocybernetic
 |---|---|---|
 | **[Clack](https://github.com/michael-berardi/clack)** | Rust, Go, C, Python | **23/23 benchmark wins**, **64× faster rebuilds** than Rust LTO, **68 KiB** JSON CLI, compile-time contract proofs |
 | **[Bezel](https://github.com/michael-berardi/bezel)** | Electron, Tauri 2 | **1.5 s first builds** vs. 65 s Tauri (**43× faster**), **371 KB** app, **0 MB** build debris |
+| **[Click](https://github.com/michael-berardi/click)** | Astro, Next.js | **60 ms cold / 29 ms warm builds** vs. 558 / 566 ms Astro (**9.3× / 19.5× faster**), **49,620 req/sec**, **4.7 MiB RAM**, **0 B client JS** |
 | **[Clackium](https://github.com/michael-berardi/clackium)** | Chrome, Headless Chromium | **2.4 MB** total vs. 1.5 GB Chrome (**625× smaller**), **2.3× faster** cold screenshots (**53% less RAM**), standalone Web Apps |
 | **[ClackTerm](https://paretocybernetics.com/projects/clackterm/)** | iTerm2, xterm.js | **1.0 MB** Liquid Glass app vs. 277 MB iTerm2, **10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor |
 | **[Gauss](https://github.com/michael-berardi/gauss)** | Claude Code, heavy CLI agents | **53–58% lower cost** across short benchmarks (100% solved), **9.6× fewer** first-request tokens, **1.2 MB** binary |
@@ -30,7 +31,7 @@ The code is open. The benchmarks run stock against upstream defaults. Every raw 
 
 **Native speed, memory safety, and compile-time contract proofs — with no garbage collector and no lifetime annotations.**
 
-Clack won **23 of 23 benchmarks** against C, Rust, Go, Swift, and Blood on Apple silicon. On 50,000 JSON + SHA-256 iterations it runs in **10.9 ms** vs. 28.6 ms in Rust LTO (**2.6× faster**) and 132 ms in Python (**12× faster**), rebuilds in **28.4 ms** vs. 1,826 ms (**64× faster**), compiles to a **68.1 KiB** stripped binary, and installs 200 packages in **52 ms** vs. 211 ms in Bun. Gauss, Carl, UltraCompress, Retex, Bezel, Clackium, ClackTerm, and Jet are built on it. [Read the benchmarks](https://github.com/michael-berardi/clack/blob/main/docs/guide.md#measured)
+Clack won **23 of 23 benchmarks** against C, Rust, Go, Swift, and Blood on Apple silicon. On 50,000 JSON + SHA-256 iterations it runs in **10.9 ms** vs. 28.6 ms in Rust LTO (**2.6× faster**) and 132 ms in Python (**12× faster**), rebuilds in **28.4 ms** vs. 1,826 ms (**64× faster**), compiles to a **68.1 KiB** stripped binary, and installs 200 packages in **52 ms** vs. 211 ms in Bun. Gauss, Carl, UltraCompress, Retex, Bezel, Click, Clackium, ClackTerm, and Jet are built on it. [Read the benchmarks](https://github.com/michael-berardi/clack/blob/main/docs/guide.md#measured)
 
 ### [Gauss](https://github.com/michael-berardi/gauss)
 
@@ -43,6 +44,12 @@ Most coding agents burn thousands of hidden prompt tokens on every turn. Gauss s
 **Build native cross-platform desktop apps at web speed — in kilobytes, not megabytes.**
 
 Ship standard HTML/CSS/JS with a Clack backend on the OS webview already on your users' macOS, Windows, and Linux machines. Against Tauri 2 on the same starter app, Bezel cuts first build time from 65 s to **1.5 s** (**43× faster**), incremental rebuilds from 45.3 s to **1.6 s** (**28× faster**), window-on-screen latency from 202 ms to **113 ms**, binary size from 4.0 MB to **371 KB** (**11× smaller**), and build debris from 990 MB to **0 MB**. [See the comparison](https://github.com/michael-berardi/bezel/blob/main/docs/guide.md#measured-benchmarks-bezel-vs-tauri-2-apple-silicon-arm64)
+
+### [Click](https://github.com/michael-berardi/click)
+
+**Build and serve zero-JavaScript websites at wire speed — in one 1.22 MiB Clack binary.**
+
+Click compiles static sites into precompressed Brotli, Zstd, and Gzip HTTP wire responses served directly from RAM, enforcing **0 B client JavaScript** and a scriptless `default-src 'none'` Content-Security-Policy on every response. Against stock Astro v7.5.3 on Apple silicon, Click cuts cold builds from 558 ms to **60 ms** (**9.3× faster**), warm rebuilds from 566 ms to **29 ms** (**19.5× faster**), raises 16-client throughput from 8,213 to **49,620 req/sec** (**6.0× higher**), cuts single-client p50 latency from 286 µs to **33 µs** (**8.7× lower**), and uses **4.7 MiB RAM** vs. 248.0 MiB (**52× less**). Built-in `click port` converts existing Astro and Next.js sites to zero-JS Click with rendered-DOM 1:1 parity — scoring **100/100/100/100** Mobile and Desktop Lighthouse on a 179-page production port. [See the benchmarks](https://github.com/michael-berardi/click/blob/main/docs/BENCHMARKS.md)
 
 ### [Clackium](https://github.com/michael-berardi/clackium)
 
