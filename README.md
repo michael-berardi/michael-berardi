@@ -13,7 +13,7 @@ I build free, local-first tools at [Pareto Cybernetics](https://paretocybernetic
 |---|---|---|
 | **[Clack](https://github.com/michael-berardi/clack)** | Rust, Go, C, Python | **23/23 benchmark wins**, **64× faster rebuilds** than Rust LTO, **68 KiB** JSON CLI, compile-time contract proofs |
 | **[Bezel](https://github.com/michael-berardi/bezel)** | Electron, Tauri 2 | **1.5 s first builds** vs. 65 s Tauri (**43× faster**), **371 KB** app, **0 MB** build debris |
-| **[Click](https://github.com/michael-berardi/click)** | Astro, Next.js | **30 ms** warm rebuild vs. 566 ms for stock Astro (**18.9× faster**), **64 ms** cold vs. 562 ms (**8.8× faster**), **0 B client JS** |
+| **[Click](https://github.com/michael-berardi/click)** | Astro, Next.js | **26 ms** warm rebuild vs. 438 ms for stock Astro (**16.8× faster**), **63 ms** cold vs. 436 ms (**6.9× faster**), **0 B client JS** |
 | **[Clackium](https://github.com/michael-berardi/clackium)** | Chrome, Headless Chromium | **2.6 MB** total vs. 1.5 GB Chrome (**575× smaller**), **1.9× faster** cold screenshots (**53% less RAM**), **65 ms** warm shots, macOS & Windows apps |
 | **[ClackTerm](https://paretocybernetics.com/projects/clackterm/)** | iTerm2, xterm.js | **1.0 MB** Liquid Glass app vs. 277 MB iTerm2, **10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor |
 | **[Gauss](https://github.com/michael-berardi/gauss)** | Claude Code, heavy CLI agents | **53–58% lower cost** across short benchmarks (100% solved), **9.6× fewer** first-request tokens, **1.2 MB** binary |
@@ -49,7 +49,7 @@ Ship standard HTML/CSS/JS with a Clack backend on the OS webview already on your
 
 **The tabs, mobile menu and accessibility dialog still worked. The browser downloaded 0 B of JavaScript.**
 
-I ported a live Astro agency site to Click. Mobile Lighthouse measured **2.3 s** for Largest Contentful Paint, down from 7.9 s. On a separate five-page test on an M5 Max, Click served **54,666 req/sec** vs. 7,844 for stock Astro preview with 16 local clients, using **5.3 MiB** of RAM vs. 243.4 MiB. The **1.43 MiB** Clack binary builds and serves static sites without Node or npm. [Try a copy of your Astro or Next.js site](https://github.com/michael-berardi/click#quick-start) · [See the benchmarks](https://github.com/michael-berardi/click/blob/v0.5.0/docs/BENCHMARKS.md)
+I ported a live Astro agency site to Click. Mobile Lighthouse measured **2.3 s** for Largest Contentful Paint, down from 7.9 s. On a separate five-page test on an M5 Max, Click served **48,457 req/sec** vs. 11,229 for stock Astro preview with 16 local clients, using **5.5 MiB** of RAM vs. 240.9 MiB. The **1.72 MiB** Clack binary builds and serves static sites without Node or npm. [Try a copy of your Astro or Next.js site](https://github.com/michael-berardi/click#quick-start) · [See the benchmarks](https://github.com/michael-berardi/click/blob/v0.7.2/docs/BENCHMARKS.md)
 
 ### [Clackium](https://github.com/michael-berardi/clackium)
 
