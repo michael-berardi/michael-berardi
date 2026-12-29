@@ -133,6 +133,9 @@ Lets agents inspect sibling terminals, send durable notes, and hand work across 
 **[ClackTerm](https://paretocybernetics.com/projects/clackterm/) · Native macOS Liquid Glass terminal in 1.0 MB**\
 **10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor (**1,164 MB/s**), **6.4×** on mixed logs (**814 MB/s**), and **3.0×** on wide CJK (**802 MB/s**), with frosted `hudWindow` chrome, per-theme opacity, and drag-to-Applications `.dmg` install. UltraTerm runs on the same engine.
 
+**[Hornet](https://github.com/michael-berardi/hornet) · Native Bezel and Clack desktop client for Buzz relays in 1.61 MB**\
+Ships a **1.61 MB** app bundle vs. 210.7 MB for stock Buzz (**131× smaller**), an **869 KB** native binary vs. 180.5 MB (**213× smaller**), **0 B** bundled sidecars vs. 30.1 MB, **28.0 MB** host footprint vs. 50.0 MB, and **354.8 ms** cold startup — with macOS Keychain custody and local CLI agent discovery. [Product page](https://paretocybernetics.com/projects/hornet/)
+
 **[Skribi](https://github.com/michael-berardi/skribi) · Distraction-free native Mac Markdown reader and writer in under 400 KB**\
 Opens an entire book as one fluid page in warm paper or true black, stores plain files you own, requires zero accounts, and never touches the network.
 
