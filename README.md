@@ -49,7 +49,7 @@ Ship standard HTML/CSS/JS with a Clack backend on the OS webview already on your
 
 **The tabs, mobile menu and accessibility dialog still worked. The browser downloaded 0 B of JavaScript.**
 
-I ported a live Astro agency site to Click. Mobile Lighthouse measured **2.3 s** for Largest Contentful Paint, down from 7.9 s. On a separate five-page test on an M5 Max, Click served **48,457 req/sec** vs. 11,229 for stock Astro preview with 16 local clients, using **5.5 MiB** of RAM vs. 240.9 MiB. The **1.72 MiB** Clack binary builds and serves static sites without Node or npm. [Try a copy of your Astro or Next.js site](https://github.com/michael-berardi/click#quick-start) · [See the benchmarks](https://github.com/michael-berardi/click/blob/v0.7.2/docs/BENCHMARKS.md)
+I ported a live Astro agency site to Click. Mobile Lighthouse measured **2.3 s** for Largest Contentful Paint, down from 7.9 s. On a separate five-page test on an M5 Max, Click served **47,536 req/sec** vs. 8,465 for stock Astro preview with 16 local clients, using **5.5 MiB** of RAM vs. 240.9 MiB. The **1.80 MiB** Clack binary builds and serves static sites without Node or npm. [Try a copy of your Astro or Next.js site](https://github.com/michael-berardi/click#quick-start) · [See the benchmarks](https://github.com/michael-berardi/click/blob/v0.7.3/docs/BENCHMARKS.md)
 
 ### [Clackium](https://github.com/michael-berardi/clackium)
 
