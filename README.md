@@ -23,7 +23,7 @@ I build free, local-first tools at [Pareto Cybernetics](https://paretocybernetic
 
 The code is open. The benchmarks run stock against upstream defaults. Every raw result is public so you can verify it yourself.
 
-[Pareto Cybernetics](https://paretocybernetics.com) · [Benchmarks](https://paretocybernetics.com/benchmarks/) · [Games](https://paretocybernetics.com/games/) · [Mouseia](https://mouseia.org) · [X](https://x.com/ParetoCybernet)
+[Pareto Cybernetics](https://paretocybernetics.com) · [Benchmarks](https://paretocybernetics.com/benchmarks/) · [Mouseia](https://mouseia.org) · [X](https://x.com/ParetoCybernet)
 
 ## Flagships
 
@@ -134,7 +134,7 @@ Lets agents inspect sibling terminals, send durable notes, and hand work across 
 **10.6× faster** than xterm.js on plain text (**1,629 MB/s**), **7.2×** on dense truecolor (**1,164 MB/s**), **6.4×** on mixed logs (**814 MB/s**), and **3.0×** on wide CJK (**802 MB/s**), with frosted `hudWindow` chrome, per-theme opacity, and drag-to-Applications `.dmg` install. UltraTerm runs on the same engine.
 
 **[Clack3D](https://paretocybernetics.com/projects/clack3d/) · Pure-Clack 3D physics engine replacing C17 Box3D and Rapier WASM**\
-**1.22× faster** 1T geomean than stock C17 Box3D across 7 interleaved scenes on macOS (Apple Silicon) — winning **5 of 7** (`joint_grid` **2.40×**, `mesh_drop` **1.32×**, `sleep` **1.25×**, `many_pyramids` **1.18×**, `buoyancy` **1.13×**) — plus **1.06× faster** 6T geomean and 12T wins on `buoyancy` (**1.37×**), `sleep` (**1.32×**), and `joint_grid` (**1.29×**). Enforces `#![forbid(unsafe_code)]` with **7/7 bit-exact** `1T == 6T == 12T` determinism, ships a **516 KB** WASM+JS bundle (**6.8× smaller** than Rapier 0.21; 30-function C ABI/WASM core, full game suite in native Clack), and powers [Castles of Sand](https://paretocybernetics.com/games/castles-of-sand/) (**293/293** tests passing). [Source & benchmarks](https://github.com/michael-berardi/clack3d)
+**1.22× faster** 1T geomean than stock C17 Box3D across 7 interleaved scenes on macOS (Apple Silicon) — winning **5 of 7** (`joint_grid` **2.40×**, `mesh_drop` **1.32×**, `sleep` **1.25×**, `many_pyramids` **1.18×**, `buoyancy` **1.13×**) — plus **1.06× faster** 6T geomean and 12T wins on `buoyancy` (**1.37×**), `sleep` (**1.32×**), and `joint_grid` (**1.29×**). Enforces `#![forbid(unsafe_code)]` with **7/7 bit-exact** `1T == 6T == 12T` determinism, ships a **516 KB** WASM+JS bundle (**6.8× smaller** than Rapier 0.21; 30-function C ABI/WASM core, full game suite in native Clack), and passes **293/293** tests. [Source & benchmarks](https://github.com/michael-berardi/clack3d)
 
 **[Hornet](https://github.com/michael-berardi/hornet) · Native Bezel and Clack desktop client for Buzz relays in 1.61 MB**\
 Ships a **1.61 MB** app bundle vs. 210.7 MB for stock Buzz (**131× smaller**), an **869 KB** native binary vs. 180.5 MB (**213× smaller**), **0 B** bundled sidecars vs. 30.1 MB, **28.0 MB** host footprint vs. 50.0 MB, and **354.8 ms** cold startup — with macOS Keychain custody and local CLI agent discovery. [Product page](https://paretocybernetics.com/projects/hornet/)
@@ -165,10 +165,6 @@ Exposes active track metadata, artwork, and playback controls as clean JSON for 
 
 **[Champollion](https://github.com/michael-berardi/champollion) · Book-length scholarly translation with automated completeness audits**\
 Translates full works from original texts while flagging dropped sections, altered reference numbers, and suspiciously short passages with auditable review records. Built for [Mouseia](https://mouseia.org).
-
-## Browser games
-
-Free, zero-install, instant play in your browser: **[Castles of Sand](https://paretocybernetics.com/games/castles-of-sand/)** (demolish a villa block by block with friends) · **[Amoeba](https://paretocybernetics.com/games/amoeba/)** (evolve from a single cell up the food chain).
 
 ---
 
